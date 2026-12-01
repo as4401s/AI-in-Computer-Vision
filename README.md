@@ -1,9 +1,22 @@
 # AI in Computer Vision
 
-Reusable Python examples for the AI in Computer Vision course by Arjun Sarkar / WhiskerBrief Courses.
+Code for the video course **AI in Computer Vision**: how machines see, from pixels and cameras to detection, segmentation, 3D, diffusion models and vision-language models, with examples from medical imaging, warehouses and package sorting, self-driving cars, robots and drones.
 
-| Part | Example | What we learn |
+Every part has its own folder with runnable code, small sample data and a README that explains what the code does, how to run it and what it prints. The code is written for learners: each file starts with a plain-language header, and every step has a short comment.
+
+## Parts
+| Part | Topic | Code |
 |---|---|---|
-| 01 | [The New Era of Computer Vision](part-01-the-new-era/) | RGB arrays, ordered patch summaries, simple task outputs, and information lost by averaging |
+| 1 | AI in Computer Vision 1: How Computers See | [part-01-how-computers-see](part-01-how-computers-see) |
 
-Each part includes its runnable code and instructions. Start with the part's README. Generated data, videos, audio, presentation files, and website files are excluded from this repository.
+## Run the code
+Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
+
+```
+pip install -r requirements.txt
+```
+
+Then follow the README inside the part folder.
+
+## Data
+Small sample files live in each part's `data/` folder with their licence next to them. Larger examples use open datasets (for example Hugging Face datasets, Kaggle and scikit-image samples), and each part README names the source and the licence.

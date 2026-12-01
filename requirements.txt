@@ -1,2 +1,6 @@
-numpy==2.3.5
-Pillow==13.0.0
+# Libraries used by the code in this repository.
+# worked_examples.py needs only numpy. The model steps need torch and torchvision.
+numpy
+pillow
+torch
+torchvision
