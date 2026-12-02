@@ -1,8 +1,14 @@
 # Libraries used by the code in this repository.
 # The worked_examples.py files need only numpy. Part 1 model steps need torch and torchvision.
 # Part 2 calibration needs opencv-python.
+# Part 3 needs pydicom, nibabel, scipy and scikit-image; pillow-heif adds the HEIF format (AVIF needs a recent Pillow).
 numpy
 pillow
 torch
 torchvision
 opencv-python
+pydicom
+nibabel
+scipy
+scikit-image
+pillow-heif
