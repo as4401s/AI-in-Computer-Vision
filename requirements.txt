@@ -1,6 +1,8 @@
 # Libraries used by the code in this repository.
-# worked_examples.py needs only numpy. The model steps need torch and torchvision.
+# The worked_examples.py files need only numpy. Part 1 model steps need torch and torchvision.
+# Part 2 calibration needs opencv-python.
 numpy
 pillow
 torch
 torchvision
+opencv-python

@@ -8,6 +8,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | Part | Topic | Code |
 |---|---|---|
 | 1 | AI in Computer Vision 1: How Computers See | [part-01-how-computers-see](part-01-how-computers-see) |
+| 2 | AI in Computer Vision 2: Camera Physics and Multi-View Geometry | [part-02-camera-physics-and-multi-view-geometry](part-02-camera-physics-and-multi-view-geometry) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
