@@ -2,12 +2,8 @@
 
 | File | What it is | Licence |
 |---|---|---|
-| `phantom_volume.nii.gz` | A simulated CT volume (64 x 64 x 24 voxels, spacing 3 x 3 x 5 mm, 16-bit integers) made from ellipses by `code/ct_phantom.py` and written by `code/nifti_resample.py` the first time it runs. SIMULATED: no patient is behind it, and it is not a real scan. | Created for this course; free to use and change. |
+| `cat.png` | Photo of Chelsea the cat (451 x 300 pixels) by Stefan van der Walt, from the scikit-image sample data | CC0 (no copyright restrictions) |
+| `head_thick.nii.gz` | A real CT scan of a head, made smaller and with thick slices (80 x 116 x 32 voxels, 2.0 x 1.8 x 4.5 mm). It is based on the Seg3D sample data of the University of Utah. | MIT |
 
-## Files the code reads but this folder does not hold
-| Source | Used by | Note |
-|---|---|---|
-| `CT_small.dcm` from the pydicom package (`pydicom.data.get_testdata_file`) | `code/dicom_to_tensor.py` | Read from the installed pydicom package, not copied here. The pydicom project distributes its test files for testing; read the licence note in the pydicom repository before you reuse the file outside this course. |
-| The cat photo `skimage.data.chelsea()` (451 x 300 pixels) from the scikit-image sample data | `code/compare_formats.py` | CC0, by Stefan van der Walt (no copyright restrictions). Loaded from the installed scikit-image package. |
-
-Regenerate the volume at any time by deleting `phantom_volume.nii.gz` and running `python code/nifti_resample.py`.
+`read_dicom.py` and `four_mistakes.py` also read `CT_small.dcm`, a test file that comes with the pydicom package (MIT).
+`four_mistakes.py` downloads the network ResNet-18 from torchvision the first time.

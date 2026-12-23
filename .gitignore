@@ -16,3 +16,6 @@ __pycache__/
 *.pth
 *.ckpt
 *.safetensors
+steps/
+saved/
+straight/

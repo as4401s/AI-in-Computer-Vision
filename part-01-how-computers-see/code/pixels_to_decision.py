@@ -15,7 +15,7 @@ What it needs
     Works on a laptop or desktop CPU, and in a free online notebook such as Google Colab.
 
 How to run
-    python pixels_to_decision.py                       (uses ../data/cat.jpg)
+    python pixels_to_decision.py                       (uses ../data/cat.png)
     python pixels_to_decision.py my_picture.jpg        (your own picture)
     python pixels_to_decision.py my_picture.jpg --no-model   (numbers only, no model)
 
@@ -40,7 +40,7 @@ import numpy as np
 from PIL import Image
 
 HERE = os.path.dirname(os.path.abspath(__file__))
-DEFAULT_PICTURE = os.path.join(HERE, "..", "data", "cat.jpg")
+DEFAULT_PICTURE = os.path.join(HERE, "..", "data", "cat.png")
 
 # The statistics ImageNet-trained models expect (one mean and one spread per colour channel).
 IMAGENET_MEAN = np.array([0.485, 0.456, 0.406], dtype=np.float32)
