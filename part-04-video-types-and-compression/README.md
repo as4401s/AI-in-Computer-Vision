@@ -67,6 +67,8 @@ crf      bytes   PSNR     SSIM
  51    106,824   27.5 dB  0.786
 ```
 
+In the video, every file is 547 bytes smaller. This is only the header of the file. It can be a little different with every version of FFmpeg.
+
 ### `clip_tensor.py`
 ```
 shape   : [16, 3, 112, 112]
