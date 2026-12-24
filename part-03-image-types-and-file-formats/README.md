@@ -8,6 +8,7 @@ How many numbers we need for light and colour (bit depth, HSV, YUV, CIELAB, alph
 ## What is in this folder
 | Path | What it does |
 |---|---|
+| `code/formulas_in_code.py` | Every formula of the video in a few lines: brightness, one JPEG block, the grey window, the affine, normalising, and a data loader. |
 | `code/read_dicom.py` | Opens a real DICOM scan, prints the tags, makes Hounsfield units, opens a window, and builds a tensor. |
 | `code/save_eight_ways.py` | Saves the same photo in eight ways, and measures the size and how much came back. |
 | `code/same_spacing.py` | Reads the affine of a volume, resamples it to small cubes, and shows why labels need the nearest value. |
@@ -19,6 +20,7 @@ Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such
 
 ```
 pip install -r ../requirements.txt
+python code/formulas_in_code.py
 python code/read_dicom.py
 python code/save_eight_ways.py
 python code/same_spacing.py
@@ -28,6 +30,54 @@ python code/four_mistakes.py
 Use your own files: `python code/read_dicom.py my_scan.dcm --level 40 --width 80`, `python code/save_eight_ways.py my_photo.png --out saved`, `python code/same_spacing.py my_scan.nii.gz --spacing 1`. Only open scans that you are allowed to use, and take the names off before you share them.
 
 ## Expected output
+### `formulas_in_code.py`
+```
+1. Brightness:  Y = 0.299 R + 0.587 G + 0.114 B
+-----------------------------------------------
+orange box, in the light : Y = 124.2
+orange box, in the shadow: Y = 62.1
+pure green: Y = 149.7
+pure blue: Y = 29.1
+
+2. One block of the cat, squeezed like JPEG does it
+---------------------------------------------------
+first amounts : [ -91.4  312.7 -130.2   33.4]
+table         : [16 11 10 16]
+rounded       : [ -6  28 -13   2]
+not zero      : 8 of 64
+largest error : 12
+
+3. Hounsfield units and the grey window
+---------------------------------------
+stored: 128 to 2191
+HU    : -896 to 1167
+grey  : 0 to 255
+HU -1000 -> grey 0
+HU    20 -> grey 64
+HU    40 -> grey 128
+HU   300 -> grey 255
+
+4. The affine: from the address of a voxel to millimetres
+---------------------------------------------------------
+[[   2.     0.     0.   -79. ]
+ [   0.     1.8    0.  -103.3]
+ [   0.     0.     4.5  -69.6]
+ [   0.     0.     0.     1. ]]
+[ 21.  -13.5 -24.7   1. ]
+[50. 50. 10.  1.]
+
+5. Normalise:  z = (x / 255 - mean) / spread
+--------------------------------------------
+torch.Size([3, 224, 224]) torch.float32
+smallest -2.05, largest 1.53
+one red value of 200 becomes 1.31
+
+6. A data set and a data loader
+-------------------------------
+torch.Size([16, 3, 224, 224])
+7 batches
+```
+
 ### `read_dicom.py`
 ```
 (0010,0010)   Patient's Name     CompressedSamples^CT1
@@ -106,3 +156,14 @@ File sizes depend on the version of each encoder, so yours can differ by a few b
 | affine | the small table that says where each voxel lies in the body |
 | resampling | calculating a new volume with a different spacing |
 | normalising | bringing the numbers into a small range around zero |
+
+## The formulas of this video
+| Formula | In words |
+|---|---|
+| `levels = 2^bits` | every new bit doubles the number of greys |
+| `Y = 0.299 R + 0.587 G + 0.114 B` | how bright a colour looks to our eyes |
+| `small = round(amount / table)` | the one step in which JPEG loses something |
+| `HU = slope x stored + intercept` | from the numbers in the file to Hounsfield units |
+| `grey = (HU - lower end) / width x 255` | the grey window of a doctor |
+| `millimetres = affine @ [i, j, k, 1]` | from the address of a voxel to its place in the body |
+| `z = (x / 255 - average) / spread` | normalising a photo for a network |

@@ -9,6 +9,7 @@ The pinhole camera and the focal length, the matrix K (intrinsics), where the ca
 | Path | What it does |
 |---|---|
 | `code/project_points.py` | Projects a traffic cone into a picture, bends the point like a lens, removes the bend, and brings the pixel back into 3D. Also repeats every small calculation of the video. |
+| `code/formulas_in_code.py` | Every formula of the video in a few lines of NumPy: field of view, projection with K, R and t, noise, gamma, and distance from two cameras. |
 | `code/calibrate_camera.py` | Measures a real camera with 13 photos of a chessboard. Works with your own photos too. |
 | `code/raw_to_photo.py` | Takes real, unprocessed sensor numbers and saves a picture after every step. |
 | `data/opencv_calibration_samples/`, `data/raw_crop.npz` | The chessboard photos and a piece of a real raw photo. See `data/README.md`. |
@@ -19,6 +20,7 @@ Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such
 ```
 pip install -r ../requirements.txt
 python code/project_points.py
+python code/formulas_in_code.py
 python code/calibrate_camera.py
 python code/calibrate_camera.py --save straight
 python code/raw_to_photo.py
@@ -78,6 +80,43 @@ the camera turns by 1 degree: the picture moves 17 pixels, at 50 m that is 0.87 
 rolling shutter: 1000 rows x 20 millionths of a second = 0.02 s, a car at 72 km/h drives 0.4 m
 ```
 
+### `formulas_in_code.py`
+```
+1. Field of view = 2 arctan(w / 2f)
+-----------------------------------
+f = 1000: 88 degrees
+f = 4000: 27 degrees
+
+2. Projection:  u = f X / Z + cx,  v = f Y / Z + cy
+---------------------------------------------------
+11600 6400 10
+1160.0 640.0
+
+3. From the world to the camera:  R (P - C)  =  R P + t
+-------------------------------------------------------
+[-1  0  4]
+[ 2  0 -1]
+[-1  0  4]
+
+4. Noise = square root of the number of photons
+-----------------------------------------------
+   100 photons: +/-  10.0  = 10%
+   400 photons: +/-  20.0  = 5%
+ 10000 photons: +/- 100.1  = 1%
+
+5. Gamma:  s = 1.055 L^(1 / 2.4) - 0.055
+----------------------------------------
+118
+0.18
+0.84
+4.6
+
+6. Stereo:  Z = f B / d
+-----------------------
+jump 100: 5.0 m, one pixel wrong: 5.1 m
+jump 25: 20.0 m, one pixel wrong: 20.8 m
+```
+
 ### `calibrate_camera.py`
 ```
 13 photos with 54 corners each: 702 corners
@@ -114,3 +153,15 @@ a number twice as large (118 to 236) means 4.7 times the light
 | gamma | the curve that gives more of the numbers to the dark parts |
 | rolling shutter | the sensor reads row after row, so fast things lean over |
 | disparity | how far a point jumps between the left and the right picture |
+
+## The formulas of this video
+| Formula | In words |
+|---|---|
+| `view = 2 x arctan(w / (2 f))` | how wide a camera sees |
+| `u = f x X / Z + cx`, `v = f x Y / Z + cy` | the formula of every camera: divide by the distance, times the focal length, add the middle |
+| `P in the camera = R (P - C) = R P + t`, with `t = -R C` | from the world to the camera: move and turn |
+| `new r = r (1 + k r^2)` | how a lens bends the picture |
+| `error = sqrt(average of distance^2)` | reprojection error: how well a calibration fits |
+| `noise = sqrt(N)` | N photons go up and down by the square root of N |
+| `s = 1.055 x L^(1 / 2.4) - 0.055` | gamma (sRGB): from light to the stored number |
+| `Z = f x B / d` | distance from two cameras |

@@ -57,6 +57,21 @@ if __name__ == "__main__":
     net(torch.zeros(1, 3, 32, 32), show=True)           # one empty picture is enough to see the shapes
     print(f"parameters: {count(net.block1):,} + {count(net.block2):,} + {count(net.head):,} = {count(net):,}")
 
+    # The same network in the short way of the video: one layer after the other.
+    net = nn.Sequential(
+        nn.Conv2d(3, 16, 3, padding=1),
+        nn.ReLU(), nn.MaxPool2d(2),
+        nn.Conv2d(16, 32, 3, padding=1),
+        nn.ReLU(), nn.MaxPool2d(2),
+        nn.Flatten(),
+        nn.Linear(32 * 8 * 8, 10))
+    print("\nTHE SAME NETWORK, WRITTEN IN THE SHORT WAY")
+    x = torch.zeros(1, 3, 32, 32)
+    for layer in net:
+        x = layer(x)
+        print(type(layer).__name__, list(x.shape))
+    print(f"parameters: {count(net):,}")
+
     patches, extra, block, head = vit_b16()
     total = patches + extra + 12 * block + head
     print("\nVISION TRANSFORMER ViT-B/16")

@@ -19,3 +19,11 @@ __pycache__/
 steps/
 saved/
 straight/
+
+!part-04-video-types-and-compression/data/dog.mp4
+!part-04-video-types-and-compression/data/dog_original.mp4
+!part-04-video-types-and-compression/data/parking_lot.mp4
+part-05-beyond-the-camera-sensors/data/*.ply
+part-05-beyond-the-camera-sensors/data/street_from_above.png
+part-05-beyond-the-camera-sensors/data/points_in_the_picture.png
+part-05-beyond-the-camera-sensors/data/hot_tea.png

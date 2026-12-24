@@ -9,6 +9,7 @@ What a picture is for a computer (pixel, channel, tensor), what happens inside a
 | Path | What it does |
 |---|---|
 | `code/worked_examples.py` | Repeats every small calculation of the video: picture size, one window over a photo, percentages from scores, box overlap. |
+| `code/formulas_in_code.py` | Every formula of the video in a few lines of NumPy: convolution, softmax, the loss, one parameter that walks downhill, attention, and intersection over union. |
 | `code/networks.py` | Builds the small network and counts the Vision Transformer ViT-B/16, with the shape after every block. |
 | `code/train_small_network.py` | Trains the small network on handwritten digits. With `--shortcut`, every digit gets its own paper colour, and you can watch the network take the shortcut. |
 | `code/pixels_to_decision.py` | An extra: takes your own picture from pixels to a tensor, and through a trained network to five labels. |
@@ -20,6 +21,7 @@ Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such
 ```
 pip install -r ../requirements.txt
 python code/worked_examples.py
+python code/formulas_in_code.py
 python code/networks.py
 python code/train_small_network.py
 python code/train_small_network.py --shortcut
@@ -90,6 +92,50 @@ corgi photo: 91.7% -> accept
 old cars: 57.3% -> ask a person
 ```
 
+### `formulas_in_code.py`
+```
+1. Convolution:  S(y, x) = sum of K times I
+-------------------------------------------
+[[ 0. 27. 27.]
+ [ 0. 27. 27.]
+ [ 0. 27. 27.]]
+5 pixels, no padding : 3
+32 pixels, padding 1 : 32
+
+2. Softmax:  p = e^z / sum of all e^z
+-------------------------------------
+[0.66 0.24 0.1 ]
+
+3. The loss:  L = -ln(p of the right answer)
+--------------------------------------------
+right answer got 99%: loss 0.01
+right answer got 66%: loss 0.42
+right answer got 10%: loss 2.30
+
+4. Gradient descent:  w = w - rate * slope
+------------------------------------------
+w = 1.00  loss = 16.00
+w = 2.60  loss =  0.64
+w = 2.92  loss =  0.03
+w = 2.98  loss =  0.00
+with a learning rate of 0.3:
+w = 1.00  loss = 16.0
+w = 5.80  loss = 31.4
+w = -0.92  loss = 61.5
+w = 8.49  loss = 120.5
+
+5. Attention:  softmax(Q K^T / sqrt(d)) V
+-----------------------------------------
+scores : [2. 1. 0.]
+weights: [0.67 0.24 0.09]
+result : 14.2
+
+6. Intersection over union
+--------------------------
+iou(a, b) = 0.5
+far apart = 0.0
+```
+
 ### `networks.py`
 ```
 SMALL NETWORK
@@ -100,6 +146,17 @@ block two  32 x 16 x 16
 pooling    32 x 8 x 8
 head       10
 parameters: 448 + 4,640 + 20,490 = 25,578
+
+THE SAME NETWORK, WRITTEN IN THE SHORT WAY
+Conv2d [1, 16, 32, 32]
+ReLU [1, 16, 32, 32]
+MaxPool2d [1, 16, 16, 16]
+Conv2d [1, 32, 16, 16]
+ReLU [1, 32, 16, 16]
+MaxPool2d [1, 32, 8, 8]
+Flatten [1, 2048]
+Linear [1, 10]
+parameters: 25,578
 
 VISION TRANSFORMER ViT-B/16
 input      3 x 224 x 224
@@ -161,3 +218,14 @@ Training starts with random numbers, so your percentages can differ a little.
 | attention | every piece of the picture asks the other pieces what matters for it |
 | IoU | the shared area of two boxes, divided by the area that they cover together |
 | shortcut | the model uses something easy that has nothing to do with the task |
+
+## The formulas of this video
+| Formula | In words |
+|---|---|
+| `S(y, x) = sum of K(i, j) x I(y + i, x + j)` | convolution: lay the filter on the picture, multiply each pair, add up |
+| `new width = (width + 2 x padding - filter) / step + 1` | how large the new picture is |
+| `p = e^z / sum of all e^z` | softmax: scores become percentages |
+| `loss = -ln(p)` | cross-entropy: small when the right answer got a lot, large when it got little |
+| `w = w - learning rate x slope` | gradient descent: one small step downhill |
+| `attention = softmax(Q K^T / sqrt(d)) V` | compare, make percentages, mix |
+| `IoU = shared area / area of both together` | how well two boxes match |
