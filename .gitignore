@@ -37,3 +37,13 @@ part-07-computational-photography-hdr-event-cameras/data/burst_*.png
 part-07-computational-photography-hdr-event-cameras/data/events_ball.png
 part-07-computational-photography-hdr-event-cameras/data/screen_*.jpg
 part-07-computational-photography-hdr-event-cameras/data/voxel_boxes.png
+part-08-classical-features-corners-sift-orb-hog/data/corners_building.png
+part-08-classical-features-corners-sift-orb-hog/data/matches_street.jpg
+part-08-classical-features-corners-sift-orb-hog/data/panorama.jpg
+part-08-classical-features-corners-sift-orb-hog/data/people_*.jpg
+part-08-classical-features-corners-sift-orb-hog/data/face_statue.jpg
+part-08-classical-features-corners-sift-orb-hog/data/box_found.png
+part-08-classical-features-corners-sift-orb-hog/data/box_straight.png
+part-08-classical-features-corners-sift-orb-hog/data/wall_dark.png
+part-08-classical-features-corners-sift-orb-hog/data/form_*.jpg
+part-08-classical-features-corners-sift-orb-hog/data/street.ply
