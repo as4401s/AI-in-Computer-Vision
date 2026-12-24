@@ -1,6 +1,6 @@
 # AI in Computer Vision 5: Beyond the Camera
 
-Code for the fifth video of the course. It turns a depth map and a real LiDAR recording into points in space, simulates a car radar, reads the temperatures of a cup of tea, projects laser points into a picture, and trains a small PointNet.
+Code for the fifth video of the course. It turns a depth map and a real LiDAR recording into points in space, simulates a car radar, reads the temperatures of a cup of tea, projects laser points into a picture, and trains a small PointNet. Two extra scripts measure distances from a pair of pictures and build a CT slice from its shadows.
 
 ## What the video covers
 Depth from two cameras, structured light, time of flight and the phase of a light wave, depth maps and point clouds, LiDAR (range image, azimuth and elevation, intensity, weak points), PointNet, radar (chirp, range resolution, Doppler effect, range-Doppler map), light that we can't see (Wien's law, thermal images, NDVI, hyperspectral images, polarisation), pictures of the inside of the body (X-ray, CT, MRI, ultrasound, PET, microscope), calibration, time synchronisation, and early, mid and late sensor fusion.
@@ -8,10 +8,12 @@ Depth from two cameras, structured light, time of flight and the phase of a ligh
 ## What is in this folder
 | Path | What it does |
 |---|---|
+| `code/depth_from_two_views.py` | Turns a real pair of pictures into a depth map and compares it with measured distances. |
 | `code/depth_to_cloud.py` | Turns a real photo of a desk and its depth map into 248,250 coloured points. |
 | `code/lidar_street.py` | Turns one full turn of a real LiDAR into 107,532 points, and draws the street from above. |
 | `code/radar_simulation.py` | Simulates 128 chirps and finds a car, a person and a wall with two Fourier transforms. |
 | `code/cup_temperature.py` | Asks a real thermal image for temperatures and marks the hot tea with one comparison. |
+| `code/ct_slice.py` | Builds a real CT slice again from 4, 18 and 180 shadows, and opens two grey windows. |
 | `code/project_points.py` | Projects the laser points into a camera picture, and turns the LiDAR by one degree. |
 | `code/train_pointnet.py` | Trains a small PointNet on simulated things and tries it on the real street. |
 | `data/` | The desk, the street, and the cup. See `data/README.md`. |
@@ -21,17 +23,32 @@ Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such
 
 ```
 pip install -r ../requirements.txt
+python code/depth_from_two_views.py
 python code/depth_to_cloud.py
 python code/lidar_street.py
 python code/radar_simulation.py
 python code/cup_temperature.py
+python code/ct_slice.py
 python code/project_points.py
 python code/train_pointnet.py
 ```
 
-The first two scripts save `.ply` files. You can walk through the points with a free viewer such as MeshLab or CloudCompare. Start with the street.
+The scripts `depth_to_cloud.py` and `lidar_street.py` save `.ply` files. You can walk through the points with a free viewer such as MeshLab or CloudCompare. Start with the street.
 
 ## Expected output
+### `depth_from_two_views.py`
+```
+pictures: (500, 741, 3)  points with an answer: 85 %
+nearest: 2.16 m  farthest: 4.67 m
+between 2 and 3 m: typical error 0.7 cm
+between 3 and 4 m: typical error 1.4 cm
+between 4 and 6 m: typical error 2.4 cm
+1000 x 0.5 / 50 = 10.0 m
+one wrong pixel at 10 m: 0.2 m
+one wrong pixel at 40 m: 3.2 m
+saved data/depth_from_two_views.png (black = no answer)
+```
+
 ### `depth_to_cloud.py`
 ```
 (248250, 3)
@@ -68,6 +85,17 @@ saved data/hot_tea.png
 sun       0.50 millionths of a metre
 skin      9.47 millionths of a metre
 hot tea   8.78 millionths of a metre
+```
+
+### `ct_slice.py`
+```
+10 cm of soft tissue: 14 % of the rays come through
+slice: (128, 128)  from -896 to 1167 Hounsfield units
+  4 shadows: mean error 306 units
+ 18 shadows: mean error 81 units
+180 shadows: mean error 12 units
+soft tissue window: from -150 to 250  bone window: from -500 to 1300
+saved data/ct_slice.png (original, 4, 18 and 180 shadows, bone window)
 ```
 
 ### `project_points.py`

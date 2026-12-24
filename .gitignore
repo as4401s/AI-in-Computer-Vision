@@ -27,3 +27,13 @@ part-05-beyond-the-camera-sensors/data/*.ply
 part-05-beyond-the-camera-sensors/data/street_from_above.png
 part-05-beyond-the-camera-sensors/data/points_in_the_picture.png
 part-05-beyond-the-camera-sensors/data/hot_tea.png
+part-05-beyond-the-camera-sensors/data/ct_slice.png
+part-05-beyond-the-camera-sensors/data/depth_from_two_views.png
+part-06-signal-processing-and-frequency-domain-vision/data/dog_*.png
+part-06-signal-processing-and-frequency-domain-vision/data/edges_*.png
+part-06-signal-processing-and-frequency-domain-vision/data/waves_*.png
+part-07-computational-photography-hdr-event-cameras/data/ball_events.npz
+part-07-computational-photography-hdr-event-cameras/data/burst_*.png
+part-07-computational-photography-hdr-event-cameras/data/events_ball.png
+part-07-computational-photography-hdr-event-cameras/data/screen_*.jpg
+part-07-computational-photography-hdr-event-cameras/data/voxel_boxes.png

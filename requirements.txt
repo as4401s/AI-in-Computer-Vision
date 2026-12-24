@@ -1,7 +1,8 @@
 # Libraries used by the code in this repository.
 # Part 1: numpy, pillow, torch, torchvision. Part 2: numpy, pillow, opencv-python.
 # Part 3: numpy, pillow (11.3 or newer for AVIF), pydicom, nibabel, scipy, torch, torchvision.
-# Part 4: numpy, opencv-python, torch, torchvision, ultralytics, and the free tool FFmpeg. Part 5: numpy, opencv-python, torch.
+# Part 4: numpy, opencv-python, torch, torchvision, ultralytics, and the free tool FFmpeg. Part 5: numpy, opencv-python, torch, pydicom, scikit-image.
+# Part 6: numpy, opencv-python, scipy, torch, torchvision. Part 7: numpy, opencv-python, torch.
 numpy
 pillow>=11.3
 torch
@@ -11,3 +12,4 @@ pydicom
 nibabel
 scipy
 ultralytics
+scikit-image

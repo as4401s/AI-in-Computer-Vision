@@ -12,6 +12,8 @@ Every part has its own folder with runnable code, small sample data and a README
 | 3 | AI in Computer Vision 3: Image Types and File Formats | [part-03-image-types-and-file-formats](part-03-image-types-and-file-formats) |
 | 4 | AI in Computer Vision 4: Video Types, Containers and Compression | [part-04-video-types-and-compression](part-04-video-types-and-compression) |
 | 5 | AI in Computer Vision 5: Beyond the Camera | [part-05-beyond-the-camera-sensors](part-05-beyond-the-camera-sensors) |
+| 6 | AI in Computer Vision 6: Signal Processing and Frequency-Domain Vision | [part-06-signal-processing-and-frequency-domain-vision](part-06-signal-processing-and-frequency-domain-vision) |
+| 7 | AI in Computer Vision 7: Computational Photography, HDR and Event Cameras | [part-07-computational-photography-hdr-event-cameras](part-07-computational-photography-hdr-event-cameras) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
