@@ -15,6 +15,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 6 | AI in Computer Vision 6: Signal Processing and Frequency-Domain Vision | [part-06-signal-processing-and-frequency-domain-vision](part-06-signal-processing-and-frequency-domain-vision) |
 | 7 | AI in Computer Vision 7: Computational Photography, HDR and Event Cameras | [part-07-computational-photography-hdr-event-cameras](part-07-computational-photography-hdr-event-cameras) |
 | 8 | AI in Computer Vision 8: Classical Features: Corners, SIFT, ORB and HOG | [part-08-classical-features-corners-sift-orb-hog](part-08-classical-features-corners-sift-orb-hog) |
+| 9 | AI in Computer Vision 9: Neural Networks from Zero | [part-09-neural-networks-from-zero](part-09-neural-networks-from-zero) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

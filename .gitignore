@@ -47,3 +47,6 @@ part-08-classical-features-corners-sift-orb-hog/data/box_straight.png
 part-08-classical-features-corners-sift-orb-hog/data/wall_dark.png
 part-08-classical-features-corners-sift-orb-hog/data/form_*.jpg
 part-08-classical-features-corners-sift-orb-hog/data/street.ply
+part-09-neural-networks-from-zero/data/MNIST/
+part-09-neural-networks-from-zero/data/mnist_mlp.npz
+part-09-neural-networks-from-zero/data/weights_zero_one.png

@@ -3,6 +3,7 @@
 # Part 3: numpy, pillow (11.3 or newer for AVIF), pydicom, nibabel, scipy, torch, torchvision.
 # Part 4: numpy, opencv-python, torch, torchvision, ultralytics, and the free tool FFmpeg. Part 5: numpy, opencv-python, torch, pydicom, scikit-image.
 # Part 6: numpy, opencv-python, scipy, torch, torchvision. Part 7: numpy, opencv-python, torch. Part 8: numpy, opencv-python (torch only for old_and_learned.py).
+# Part 9: numpy, scikit-learn, torch, torchvision, pillow.
 numpy
 pillow>=11.3
 torch
@@ -13,3 +14,4 @@ nibabel
 scipy
 ultralytics
 scikit-image
+scikit-learn
