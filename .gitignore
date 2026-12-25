@@ -50,3 +50,10 @@ part-08-classical-features-corners-sift-orb-hog/data/street.ply
 part-09-neural-networks-from-zero/data/MNIST/
 part-09-neural-networks-from-zero/data/mnist_mlp.npz
 part-09-neural-networks-from-zero/data/weights_zero_one.png
+part-10-convolutional-networks-how-a-cnn-sees/data/cifar10.npz
+part-10-convolutional-networks-how-a-cnn-sees/data/MNIST/
+part-10-convolutional-networks-how-a-cnn-sees/data/pneumoniamnist.npz
+part-10-convolutional-networks-how-a-cnn-sees/data/feature_map.png
+part-10-convolutional-networks-how-a-cnn-sees/data/grad_cam_*.jpg
+part-10-convolutional-networks-how-a-cnn-sees/data/map_*.jpg
+part-10-convolutional-networks-how-a-cnn-sees/data/xray_grad_cam.jpg
