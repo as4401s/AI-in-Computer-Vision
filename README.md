@@ -19,6 +19,8 @@ Every part has its own folder with runnable code, small sample data and a README
 | 10 | AI in Computer Vision 10: Convolutional Networks, How a CNN Sees | [part-10-convolutional-networks-how-a-cnn-sees](part-10-convolutional-networks-how-a-cnn-sees) |
 | 11 | AI in Computer Vision 11: Modern Convolutional Networks, From ResNet to ConvNeXt-V2 | [part-11-modernized-convnets-resnet-to-convnext-v2](part-11-modernized-convnets-resnet-to-convnext-v2) |
 | 12 | AI in Computer Vision 12: Vision Transformers, From Patches to RoPE and Registers | [part-12-vision-transformers-vit-rope-registers](part-12-vision-transformers-vit-rope-registers) |
+| 13 | AI in Computer Vision 13: Self-Supervised Vision, From SimCLR and MAE to DINOv3 | [part-13-self-supervised-vision-mae-to-dinov3](part-13-self-supervised-vision-mae-to-dinov3) |
+| 15 | AI in Computer Vision 15: Datasets, Labels, Metrics and Bias | [part-15-datasets-labels-metrics-and-bias](part-15-datasets-labels-metrics-and-bias) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

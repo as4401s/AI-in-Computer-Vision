@@ -69,3 +69,17 @@ part-12-vision-transformers-vit-rope-registers/data/tissue.zip
 part-12-vision-transformers-vit-rope-registers/data/tissue_tokens.npz
 part-12-vision-transformers-vit-rope-registers/data/tissue_map.npy
 part-12-vision-transformers-vit-rope-registers/data/tissue_colours.jpg
+part-13-self-supervised-vision-mae-to-dinov3/data/stl10
+part-13-self-supervised-vision-mae-to-dinov3/data/stl10/
+part-13-self-supervised-vision-mae-to-dinov3/data/*.pt
+part-13-self-supervised-vision-mae-to-dinov3/data/*.npy
+part-13-self-supervised-vision-mae-to-dinov3/data/click_*.jpg
+part-13-self-supervised-vision-mae-to-dinov3/data/masked.png
+part-13-self-supervised-vision-mae-to-dinov3/data/friends.png
+part-15-datasets-labels-metrics-and-bias/data/photos
+part-15-datasets-labels-metrics-and-bias/data/photos/
+part-15-datasets-labels-metrics-and-bias/data/instances_val2017.json
+part-15-datasets-labels-metrics-and-bias/data/*.npz
+part-15-datasets-labels-metrics-and-bias/data/*.pt
+part-15-datasets-labels-metrics-and-bias/data/found_people.json
+part-15-datasets-labels-metrics-and-bias/data/model_card.md
