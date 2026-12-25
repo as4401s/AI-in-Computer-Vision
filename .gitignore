@@ -57,3 +57,8 @@ part-10-convolutional-networks-how-a-cnn-sees/data/feature_map.png
 part-10-convolutional-networks-how-a-cnn-sees/data/grad_cam_*.jpg
 part-10-convolutional-networks-how-a-cnn-sees/data/map_*.jpg
 part-10-convolutional-networks-how-a-cnn-sees/data/xray_grad_cam.jpg
+part-11-modernized-convnets-resnet-to-convnext-v2/data/imagenette2-160
+part-11-modernized-convnets-resnet-to-convnext-v2/data/imagenette2-160/
+part-11-modernized-convnets-resnet-to-convnext-v2/data/imagenette_96.npz
+part-11-modernized-convnets-resnet-to-convnext-v2/data/lights_*.jpg
+part-11-modernized-convnets-resnet-to-convnext-v2/data/*.pt
