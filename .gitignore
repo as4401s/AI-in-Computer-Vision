@@ -62,3 +62,10 @@ part-11-modernized-convnets-resnet-to-convnext-v2/data/imagenette2-160/
 part-11-modernized-convnets-resnet-to-convnext-v2/data/imagenette_96.npz
 part-11-modernized-convnets-resnet-to-convnext-v2/data/lights_*.jpg
 part-11-modernized-convnets-resnet-to-convnext-v2/data/*.pt
+part-12-vision-transformers-vit-rope-registers/data/imagenette2-320
+part-12-vision-transformers-vit-rope-registers/data/imagenette2-320/
+part-12-vision-transformers-vit-rope-registers/data/tissue/
+part-12-vision-transformers-vit-rope-registers/data/tissue.zip
+part-12-vision-transformers-vit-rope-registers/data/tissue_tokens.npz
+part-12-vision-transformers-vit-rope-registers/data/tissue_map.npy
+part-12-vision-transformers-vit-rope-registers/data/tissue_colours.jpg

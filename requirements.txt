@@ -5,6 +5,7 @@
 # Part 6: numpy, opencv-python, scipy, torch, torchvision. Part 7: numpy, opencv-python, torch. Part 8: numpy, opencv-python (torch only for old_and_learned.py).
 # Part 9: numpy, scikit-learn, torch, torchvision, pillow. Part 10: numpy, opencv-python, torch, torchvision (medmnist only for the download in xray.py).
 # Part 11: numpy, pillow, opencv-python, torch, torchvision.
+# Part 12: numpy, opencv-python, torch, torchvision, timm.
 numpy
 pillow>=11.3
 torch
@@ -16,3 +17,4 @@ scipy
 ultralytics
 scikit-image
 scikit-learn
+timm
