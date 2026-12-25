@@ -6,6 +6,7 @@
 # Part 9: numpy, scikit-learn, torch, torchvision, pillow. Part 10: numpy, opencv-python, torch, torchvision (medmnist only for the download in xray.py).
 # Part 11: numpy, pillow, opencv-python, torch, torchvision.
 # Part 12: numpy, opencv-python, torch, torchvision, timm. Part 13: numpy, opencv-python, torch, timm.
+# Part 14: numpy, opencv-python, torch, timm (transformers and pillow only for dinov3_transformers.py).
 # Part 15: numpy, opencv-python, torch, torchvision, timm (scikit-learn only for a comparison).
 numpy
 pillow>=11.3
