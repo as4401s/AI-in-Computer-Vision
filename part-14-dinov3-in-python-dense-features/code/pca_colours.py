@@ -11,6 +11,7 @@ import torch
 
 from dense import DATA, crop, dense, load
 
+CUT = 0.15          # where the animal begins on the first component. Chosen by looking: at zero, the sky comes along
 PHOTOS = ["dog", "horse", "zebra", "cow", "sheep", "giraffe", "golden", "cat"]
 
 
@@ -35,9 +36,11 @@ def foreground(maps):
 
 def colours(maps, mask):
     """PCA on the animal patches of all photos. The top three components become red, green and blue."""
-    x = torch.stack(maps)
+    # every animal loses its own average first. Then it does not matter any more what kind of animal it is, only the part matters
+    x = torch.stack([m - m[k].mean(0) for m, k in zip(maps, mask)])
     mean, d, share = pca(x[mask], 3)
     y = (x - mean) @ d.T
+    y = y * y[mask].pow(3).mean(0).sign()                      # plus or minus is free. We choose it so that the smaller group is bright
     low, high = torch.quantile(y[mask], 0.02, dim=0), torch.quantile(y[mask], 0.98, dim=0)
     return ((y - low) / (high - low)).clamp(0, 1) * mask[..., None], share
 
@@ -47,7 +50,7 @@ if __name__ == "__main__":
     photos = [crop(cv2.imread(str(DATA / f"{n}.jpg"))) for n in PHOTOS]
     maps = [dense(model, p) for p in photos]
     score, first = foreground(maps)
-    mask = score > 0
+    mask = score > CUT
     rgb, share = colours(maps, mask)
     print(f"{len(PHOTOS)} photos, {len(PHOTOS) * model.side ** 2:,} patches, {maps[0].shape[-1]} numbers each")
     print(f"first component explains {100 * first:.0f} % of all differences")

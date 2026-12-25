@@ -1,6 +1,6 @@
 """One click on the tip of the heart, and the same place in other children.
 
-What it does : the same search as match.py, but on real chest X-rays. It compares the last layer with layer 8: which one is more exact here?
+What it does : the same search as match.py, but on real chest X-rays. It compares layer 8 with the last layer. Here, both find nearly the same places
 What it needs: torch, timm, numpy, opencv-python. Downloads PneumoniaMNIST with 224 x 224 pixels (204 MB)
 Data         : J. Yang and others, MedMNIST v2, licence CC BY 4.0; X-rays by D. Kermany and others, 2018
 Run          : python code/match_xray.py

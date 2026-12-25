@@ -102,7 +102,8 @@ if __name__ == "__main__":
         v, t = np.array(runs).T
         print(f"{name:<16} {sum(p.numel() for p in probe.parameters()):5,} numbers to learn   validation {v.mean():.1f} %   test {t.mean():.1f} % (five runs, {t.min():.1f} to {t.max():.1f})")
     w = probe.weights(xt).detach()
-    print(f"the ten most important of 256 patches get {100 * w.topk(10).values.sum(1).mean():.0f} % of the weight (without learning it would be {1000 / 256:.0f} %)")
+    half = w.shape[1] // 2
+    print(f"the half of the patches that counts more gets {100 * w.topk(half).values.sum(1).mean():.0f} % of the weight (without learning it would be 50 %)")
     torch.save(dict(weights=w, answers=probe(xt).argmax(1), names=yt), DATA / "leaves_attention.pt")
     few = torch.cat([torch.where(y == k)[0][:10] for k in range(3)])
     torch.manual_seed(0)

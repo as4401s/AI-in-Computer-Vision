@@ -2,6 +2,9 @@
 
 What it does : loads the model, prepares a photo, and returns the patch tokens of one or several layers as a map (rows, columns, numbers)
 What it needs: torch, timm, numpy, opencv-python. Downloads the weights in the first run (about 85 MB)
+Licence      : the weights of DINOv3 have their own licence from Meta. Whoever uses them accepts it. So read it first:
+               https://ai.meta.com/resources/models-and-libraries/dinov3-license
+               If you do not want that, change MODEL to "dinov2". That model has the same size and the licence Apache 2.0
 Run          : python code/dense.py            or with your own photo: python code/dense.py photo.jpg
 """
 import sys
@@ -13,9 +16,9 @@ import torch
 from torch.nn import functional as F
 
 DATA = Path(__file__).resolve().parent.parent / "data"
-MODELS = {"dinov3": "vit_small_patch16_dinov3.lvd1689m",       # needs that you accept the licence of Meta first
+MODELS = {"dinov3": "vit_small_patch16_dinov3.lvd1689m",       # DINOv3 License of Meta, see above
           "dinov2": "vit_small_patch14_reg4_dinov2.lvd142m"}   # Apache 2.0, free for everybody
-MODEL = "dinov2"
+MODEL = "dinov3"          # change this one word to "dinov2" for the other model
 
 
 def load(name=MODEL, side=37):

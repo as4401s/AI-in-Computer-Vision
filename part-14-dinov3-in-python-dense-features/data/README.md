@@ -14,7 +14,8 @@
 | beans | downloaded by `code/probe_leaves.py`; Makerere AI Lab, 2020 | MIT License; not stored here |
 | TUM RGB-D | downloaded by `code/desk.py`; J. Sturm, N. Engelhard, F. Endres, W. Burgard and D. Cremers, 2012 | CC BY 4.0; not stored here |
 | PneumoniaMNIST, 224 x 224 | downloaded by `code/match_xray.py`; J. Yang and others, MedMNIST v2; X-rays by D. Kermany and others, 2018 | CC BY 4.0; not stored here |
-| Weights of the network | downloaded by the package timm: DINOv2 ViT-S/14 with registers (Meta AI) | Apache License 2.0; not stored here |
+| Weights of the network | downloaded by the package timm: DINOv3 ViT-S/16 (Meta AI). Results in this folder were made with DINOv3 | DINOv3 License of Meta, https://ai.meta.com/resources/models-and-libraries/dinov3-license; not stored here |
+| Weights of the other network, only if you change `MODEL` | downloaded by the package timm: DINOv2 ViT-S/14 with registers (Meta AI) | Apache License 2.0; not stored here |
 
 Each photo was cut to a square, nothing else was changed. All results are made on your computer and are not part of the repository.
 

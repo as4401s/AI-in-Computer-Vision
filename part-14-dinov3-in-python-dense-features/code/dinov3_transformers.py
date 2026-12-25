@@ -2,7 +2,7 @@
 
 What it does : loads DINOv3 ViT-S/16, prepares a photo, and returns one token for every patch
 What it needs: torch, transformers (4.56 or newer), pillow. And your own yes to the licence of Meta: read the "DINOv3 License" on the page
-               of the model at Hugging Face, accept it with your account, and log in once with "hf auth login"
+               of the model at Hugging Face, accept it there with your account, and log in once with "hf auth login"
 Run          : python code/dinov3_transformers.py            or with your own photo: python code/dinov3_transformers.py photo.jpg
 """
 import sys

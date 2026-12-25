@@ -5,8 +5,23 @@ Code for the fourteenth video of the course. A large Vision Transformer writes 3
 ## What the video covers
 Dense patch features, principal component analysis (PCA) with numbers by hand, the first component as foreground, three components as red, green and blue, the blocks and the weights of DINOv3 ViT-S/16, what the different layers know, several layers together, zero-shot correspondence and keypoint transfer, cosine similarity, PCK, linear and attentive probes for classification and depth, and three examples: X-rays, photos from the air, and a robot that looks for the handle of a mug.
 
-## DINOv3 or DINOv2?
-The weights of DINOv3 have their own licence. You have to read and accept it yourself, with your own account. All results here were made with the small model of DINOv2 with registers, which has the same size and the free licence Apache 2.0. The scripts are written for both: after you have accepted the licence, change `MODEL = "dinov2"` to `MODEL = "dinov3"` in `code/dense.py`. Your numbers will then be a little different from the ones below. We have not run this version.
+## The licence of DINOv3
+The weights of DINOv3 have their own licence from Meta, the [DINOv3 License](https://ai.meta.com/resources/models-and-libraries/dinov3-license). Whoever uses the weights accepts it, so please read it before the first run. Among other rules: if you pass the model on, the licence has to go with it, and if you publish results, you have to say that you used DINOv3. The weights are not stored in this repository. The scripts download them through the package timm.
+
+If you do not want this licence, change `MODEL = "dinov3"` to `MODEL = "dinov2"` in `code/dense.py`. DINOv2 with registers has the same size and the licence Apache 2.0.
+
+All results here and in the video were made with DINOv3 ViT-S/16. We ran the same scripts with DINOv2 ViT-S/14 too. Both cut the photo into the same number of patches. So DINOv3 gets a few more pixels (592 instead of 518), because its patches are larger:
+
+| Test | DINOv2 small | DINOv3 small |
+|---|---|---|
+| Keypoints on people, last layer | 47.6 % | 50.4 % |
+| Points on a desk, camera turned by 0 to 15 degrees | 60 % | 79 % |
+| Points on a desk, 15 to 30 degrees | 38 % | 52 % |
+| Points on a desk, 30 to 60 degrees | 26 % | 30 % |
+| Ill leaves, linear probe | 91.7 % | 95.2 % |
+| Ill leaves, attentive probe | 93.8 % | 96.7 % |
+| Ill leaves, linear probe, only ten photos of each kind | 83.6 % | 81.2 % |
+| Distance, linear probe, average error | 22.5 % | 22.2 % |
 
 ## What is in this folder
 | Path | What it does |
@@ -18,9 +33,9 @@ The weights of DINOv3 have their own licence. You have to read and accept it you
 | `code/match_people.py` | How often is a match right? 9,902 keypoints on 269 people, for five layers and for four layers together. |
 | `code/probe_leaves.py` | Is the bean plant ill? A linear probe and an attentive probe on frozen tokens. |
 | `code/probe_depth.py` | How far away is every patch? The same two kinds of probes, tested in another room. |
-| `code/match_xray.py` | Medical example: one click on the tip of the heart, and the same place in five other X-rays. |
+| `code/match_xray.py` | Medical example: one click on the tip of the heart, and the same place in five other X-rays, with layer 8 and with the last layer. |
 | `code/match_robot.py` | Robot example: one click on the handle of a mug, the handle from seven other sides, and a test with 3,003 points. |
-| `code/dinov3_transformers.py` | The same tokens with DINOv3 and Hugging Face Transformers, after the documentation of the library. Not run by us, see above. |
+| `code/dinov3_transformers.py` | The same tokens with Hugging Face Transformers, after the documentation of the library. Not run by us. |
 | `code/desk.py` | Loads the photos of the desk, with distances and the places of the camera. |
 | `data/` | Eight photos of animals. Downloads and results land here too. See `data/README.md`. |
 
@@ -77,8 +92,8 @@ e^0.7 = 2.0 metres
 
 ### `dense.py`
 ```
-model: vit_small_patch14_reg4_dinov2.lvd142m   22,057,344 weights, 12 blocks
-photo in: (1, 3, 518, 518)
+model: vit_small_patch16_dinov3.lvd1689m   21,586,944 weights, 12 blocks
+photo in: (1, 3, 592, 592)
 tokens out: (1, 1374, 384)  = 5 extra tokens (1 class, 4 registers) + 37 x 37 patches
 last layer as a map: (37, 37, 384)
 four layers together: (37, 37, 1536)
@@ -87,49 +102,49 @@ four layers together: (37, 37, 1536)
 ### `pca_colours.py`
 ```
 8 photos, 10,952 patches, 384 numbers each
-first component explains 10 % of all differences
-  dog      animal:  32 % of the patches
-  horse    animal:  26 % of the patches
-  zebra    animal:  46 % of the patches
-  cow      animal:  45 % of the patches
-  sheep    animal:  36 % of the patches
-  giraffe  animal:  45 % of the patches
-  golden   animal:  43 % of the patches
-  cat      animal:  39 % of the patches
-on the animals, the top three components explain 11 %, 9 %, 8 % = 27 % together
+first component explains 11 % of all differences
+  dog      animal:  23 % of the patches
+  horse    animal:  19 % of the patches
+  zebra    animal:  32 % of the patches
+  cow      animal:  35 % of the patches
+  sheep    animal:  24 % of the patches
+  giraffe  animal:  26 % of the patches
+  golden   animal:  25 % of the patches
+  cat      animal:  44 % of the patches
+on the animals, the top three components explain 14 %, 9 %, 7 % = 30 % together
 written: data/pca_colours.jpg
 ```
 
 ### `match.py`
 ```
-ear        horse (0.27, 0.22) 0.59  zebra (0.14, 0.08) 0.54  cow (0.94, 0.29) 0.36  sheep (0.61, 0.12) 0.44  giraffe (0.75, 0.12) 0.47  cat (0.36, 0.31) 0.58
-nose       horse (0.18, 0.43) 0.54  zebra (0.18, 0.39) 0.46  cow (0.83, 0.50) 0.50  sheep (0.74, 0.27) 0.49  giraffe (0.85, 0.25) 0.51  cat (0.40, 0.41) 0.38
-front paw  horse (0.39, 0.76) 0.52  zebra (0.53, 0.87) 0.63  cow (0.76, 0.86) 0.64  sheep (0.65, 0.94) 0.65  giraffe (0.44, 0.97) 0.51  cat (0.39, 0.69) 0.66
-tail       horse (0.81, 0.58) 0.50  zebra (0.98, 0.34) 0.28  cow (0.08, 0.53) 0.54  sheep (0.40, 0.58) 0.40  giraffe (0.11, 0.58) 0.53  cat (0.04, 0.88) 0.45
-back       horse (0.63, 0.39) 0.39  zebra (0.77, 0.34) 0.32  cow (0.20, 0.28) 0.54  sheep (0.42, 0.39) 0.48  giraffe (0.15, 0.50) 0.49  cat (0.18, 0.80) 0.53
+ear        horse (0.27, 0.24) 0.70  zebra (0.16, 0.09) 0.71  cow (0.93, 0.30) 0.62  sheep (0.63, 0.13) 0.63  giraffe (0.80, 0.11) 0.63  cat (0.45, 0.32) 0.70
+nose       horse (0.18, 0.41) 0.69  zebra (0.19, 0.38) 0.64  cow (0.81, 0.47) 0.71  sheep (0.77, 0.28) 0.62  giraffe (0.83, 0.22) 0.66  cat (0.42, 0.41) 0.58
+front paw  horse (0.70, 0.74) 0.70  zebra (0.54, 0.88) 0.69  cow (0.51, 0.87) 0.71  sheep (0.78, 0.94) 0.74  giraffe (0.44, 0.96) 0.61  cat (0.40, 0.67) 0.74
+tail       horse (0.81, 0.51) 0.60  zebra (0.44, 0.64) 0.47  cow (0.09, 0.50) 0.72  sheep (0.43, 0.72) 0.51  giraffe (0.12, 0.66) 0.60  cat (0.04, 0.86) 0.61
+back       horse (0.50, 0.52) 0.55  zebra (0.56, 0.47) 0.48  cow (0.23, 0.26) 0.62  sheep (0.50, 0.45) 0.60  giraffe (0.26, 0.50) 0.64  cat (0.56, 0.42) 0.61
 written: data/match.jpg
 ```
 
 ### `match_people.py`
 ```
 269 people, 807 pairs
-layer 3                    right 22.4 %   left and right mixed up  6.6 %   of 9,902 keypoints
-layer 6                    right 29.7 %   left and right mixed up  8.2 %   of 9,902 keypoints
-layer 9                    right 40.0 %   left and right mixed up 11.1 %   of 9,902 keypoints
-layer 11                   right 47.1 %   left and right mixed up 13.0 %   of 9,902 keypoints
-layer 12, the last         right 47.6 %   left and right mixed up 14.2 %   of 9,902 keypoints
-6, 9, 11 and 12 together   right 45.7 %   left and right mixed up 12.7 %   of 9,902 keypoints
-the last layer, point by point: nose 80, left eye 82, right eye 81, left ear 72, right ear 71, left shoulder 43, right shoulder 46, left elbow 34, right elbow 41, left wrist 35, right wrist 39, left hip 37, right hip 36, left knee 33, right knee 36, left ankle 47, right ankle 44
+layer 3                    right 22.9 %   left and right mixed up  7.8 %   of 9,902 keypoints
+layer 6                    right 26.8 %   left and right mixed up  8.8 %   of 9,902 keypoints
+layer 9                    right 38.2 %   left and right mixed up 11.2 %   of 9,902 keypoints
+layer 11                   right 47.4 %   left and right mixed up 12.9 %   of 9,902 keypoints
+layer 12, the last         right 50.4 %   left and right mixed up 15.5 %   of 9,902 keypoints
+6, 9, 11 and 12 together   right 44.5 %   left and right mixed up 12.8 %   of 9,902 keypoints
+the last layer, point by point: nose 78, left eye 81, right eye 79, left ear 73, right ear 68, left shoulder 50, right shoulder 49, left elbow 36, right elbow 42, left wrist 37, right wrist 42, left hip 45, right hip 43, left knee 37, right knee 36, left ankle 50, right ankle 46
 for comparison, without looking, always the same place in the cut-out: 32.4 %
 ```
 
 ### `probe_leaves.py`
 ```
 1,034 photos for training, 133 for validation, 128 for the test; (256, 384) per photo
-linear probe     1,155 numbers to learn   validation 95.3 %   test 91.7 % (five runs, 89.8 to 94.5)
-attentive probe  1,539 numbers to learn   validation 98.0 %   test 93.8 % (five runs, 93.0 to 94.5)
-the ten most important of 256 patches get 33 % of the weight (without learning it would be 4 %)
-linear probe with only ten photos per kind: test 83.6 %
+linear probe     1,155 numbers to learn   validation 96.5 %   test 95.2 % (five runs, 92.2 to 97.7)
+attentive probe  1,539 numbers to learn   validation 97.0 %   test 96.7 % (five runs, 96.1 to 96.9)
+the half of the patches that counts more gets 88 % of the weight (without learning it would be 50 %)
+linear probe with only ten photos per kind: test 81.2 %
 ```
 
 ### `probe_depth.py`
@@ -137,38 +152,40 @@ linear probe with only ten photos per kind: test 83.6 %
 404 photos for learning, 184 photos of another room for the test, 1,024 patches per photo
 always the same distance           average error 37.2 %   less than a quarter wrong: 41.0 %
 only the place in the photo        average error 37.9 %   less than a quarter wrong: 37.4 %
-linear probe, 385 numbers          average error 22.5 %   less than a quarter wrong: 57.5 %
-attentive probe, 592,513 numbers   average error 23.2 %   less than a quarter wrong: 52.3 %
+linear probe, 385 numbers          average error 22.2 %   less than a quarter wrong: 52.7 %
+attentive probe, 592,513 numbers   average error 22.5 %   less than a quarter wrong: 54.1 %
 ```
 
 ### `match_xray.py`
 ```
-layer  8: (0.77, 0.69)  (0.72, 0.69)  (0.71, 0.64)  (0.85, 0.72)  (0.74, 0.74)
-layer 12: (0.77, 0.69)  (0.72, 0.58)  (0.71, 0.63)  (0.85, 0.74)  (0.76, 0.69)
+layer  8: (0.76, 0.72)  (0.72, 0.69)  (0.69, 0.66)  (0.85, 0.77)  (0.74, 0.72)
+layer 12: (0.77, 0.74)  (0.72, 0.69)  (0.69, 0.66)  (0.82, 0.79)  (0.74, 0.74)
 written: data/xray.jpg (first row layer 8, second row the last layer)
 ```
 
 ### `match_robot.py`
 ```
-moment 150: the handle is at (0.14, 0.74), similarity 0.95
+moment 150: the handle is at (0.14, 0.74), similarity 0.98
 moment 146: the handle is at (0.29, 0.52), similarity 0.91
-moment  10: the handle is at (0.53, 0.79), similarity 0.80
-moment  14: the handle is at (0.44, 0.71), similarity 0.89
-moment  18: the handle is at (0.13, 0.39), similarity 0.89
-moment  20: the handle is at (0.17, 0.45), similarity 0.89
-moment 136: the handle is at (0.69, 0.43), similarity 0.70
+moment  10: the handle is at (0.52, 0.77), similarity 0.84
+moment  14: the handle is at (0.45, 0.69), similarity 0.91
+moment  18: the handle is at (0.13, 0.37), similarity 0.92
+moment  20: the handle is at (0.18, 0.46), similarity 0.92
+moment 136: the handle is at (0.64, 0.37), similarity 0.79
 3,003 points, 155 photos. Right means: at most 24 of 480 pixels away
-  camera turned by  0 to 15 degrees:  60 % right.   Only points that find their way back (70 %):  71 % right
-  camera turned by 15 to 30 degrees:  38 % right.   Only points that find their way back (53 %):  50 % right
-  camera turned by 30 to 60 degrees:  26 % right.   Only points that find their way back (44 %):  36 % right
-  camera turned by 60 to 90 degrees:  15 % right.   Only points that find their way back (36 %):  20 % right
+  camera turned by  0 to 15 degrees:  79 % right.   Only points that find their way back (86 %):  86 % right
+  camera turned by 15 to 30 degrees:  52 % right.   Only points that find their way back (63 %):  66 % right
+  camera turned by 30 to 60 degrees:  30 % right.   Only points that find their way back (47 %):  42 % right
+  camera turned by 60 to 90 degrees:  16 % right.   Only points that find their way back (41 %):  22 % right
 ```
 
-Four results are worth a second look:
-- The last layer is the best one for keypoints on people. On X-rays, layer 8 fits a little better, because everybody stands in the same way and the place in the picture helps.
-- The attentive probe is ahead of the linear probe by about three photos of 128. That is not much.
-- For the distance, the large probe with attention is not better than the linear one. It has 1,500 times more weights, and only 404 photos to learn from.
-- Points that find their way back to the click are right more often (71 instead of 60 percent for a small turn). That check needs no labels, but it does not make the points safe enough for a robot.
+Some results are worth a second look:
+- Before the second PCA, every animal loses its own average. Without this step, the first colour shows the kind of animal and not the part.
+- The last layer is the best one for keypoints on people. In about 15 of 100 points, left and right get mixed up.
+- The attentive probe is ahead of the linear probe by about two photos of 128. That is not much. It finds the whole leaf, not the single spots.
+- For the distance, the large probe with attention is not better than the linear one (22.5 against 22.2 percent average error). It has 1,500 times more weights, and only 404 photos to learn from.
+- In one of the photos of the desk (moment 136), the answer is wrong: the handle has turned to the front, and the model points to the side of the mug. The similarity is the lowest there.
+- Points that find their way back to the click are right more often (86 instead of 79 percent for a small turn). That check needs no labels, but it does not make the points safe enough for a robot.
 
 ## The formulas of this video
 | Formula | In words |
