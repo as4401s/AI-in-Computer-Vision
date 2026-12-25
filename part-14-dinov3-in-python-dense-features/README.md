@@ -44,6 +44,7 @@ python code/match_robot.py
 - `match_people.py` downloads 380 MB, `probe_leaves.py` 180 MB, `match_xray.py` 204 MB.
 - `match_robot.py` streams one recording of 2 GB, and `probe_depth.py` four more, together 6 GB. They keep only about 600 MB. If you only want to see the idea, start with the other scripts.
 - Your own photo: `python code/dense.py photo.jpg`
+- In the video, a few long lines are shortened, so that you can read them. The calculation is the same.
 
 ## Expected output
 ### `worked_examples.py`

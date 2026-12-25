@@ -62,13 +62,17 @@ class Attentive(nn.Module):
 
     def __init__(self, width=384, kinds=3):
         super().__init__()
-        self.question, self.head = nn.Parameter(torch.zeros(width)), nn.Linear(width, kinds)
+        self.question = nn.Parameter(torch.zeros(width))      # starts with zeros: all patches count the same
+        self.head = nn.Linear(width, kinds)
 
     def weights(self, x):
+        """How much does every patch count? Only for the picture of the weights."""
         return (x @ self.question / x.shape[-1] ** 0.5).softmax(-1)
 
     def forward(self, x):
-        return self.head((self.weights(x)[..., None] * x).sum(1))
+        s = x @ self.question / x.shape[-1] ** 0.5
+        a = s.softmax(-1)
+        return self.head((a[..., None] * x).sum(1))
 
 
 def train(probe, x, y, steps=600, rate=3e-3):
