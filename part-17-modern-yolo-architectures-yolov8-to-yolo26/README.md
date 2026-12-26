@@ -214,40 +214,40 @@ street.jpg           71      2.14     0.35
 ### `nms_free.py`
 ```
 answer: [5, 6] = objects x (four sides, score, name)
-car            score 0.91   box 65, 287, 227, 375
-car            score 0.88   box 225, 262, 267, 294
-car            score 0.63   box 159, 257, 176, 271
-car            score 0.51   box 139, 261, 154, 268
-fire hydrant   score 0.28   box 79, 271, 85, 282
+car            score 0.91   box [65, 287, 227, 375]
+car            score 0.88   box [225, 262, 267, 294]
+car            score 0.63   box [159, 257, 176, 271]
+car            score 0.51   box [139, 261, 154, 268]
+fire hydrant   score 0.28   box [79, 271, 85, 282]
 ```
 
 ### `nms_free.py dash.jpg`
 Look at the two pick-up trucks: each of them has two boxes in the same place, one with the name car, and one with the name truck.
 ```
 answer: [15, 6] = objects x (four sides, score, name)
-car            score 0.88   box 0, 370, 326, 603
-car            score 0.74   box 959, 387, 1080, 425
-car            score 0.69   box 481, 336, 754, 585
-traffic light  score 0.65   box 9, 149, 40, 217
-traffic light  score 0.61   box 959, 249, 977, 287
-traffic light  score 0.59   box 1010, 229, 1029, 272
-traffic light  score 0.52   box 166, 145, 197, 209
-truck          score 0.51   box 750, 362, 944, 500
-car            score 0.48   box 283, 369, 459, 491
-traffic light  score 0.47   box 921, 265, 935, 297
-car            score 0.44   box 1093, 392, 1164, 664
-car            score 0.38   box 750, 362, 944, 500
-truck          score 0.32   box 283, 369, 459, 491
-traffic light  score 0.31   box 531, 310, 541, 333
-car            score 0.26   box 932, 392, 973, 421
+car            score 0.88   box [0, 370, 326, 603]
+car            score 0.74   box [959, 387, 1080, 425]
+car            score 0.69   box [481, 336, 754, 585]
+traffic light  score 0.65   box [9, 149, 40, 217]
+traffic light  score 0.61   box [959, 249, 977, 287]
+traffic light  score 0.59   box [1010, 229, 1029, 272]
+traffic light  score 0.52   box [166, 145, 197, 209]
+truck          score 0.51   box [750, 362, 944, 500]
+car            score 0.48   box [283, 369, 459, 491]
+traffic light  score 0.47   box [921, 265, 935, 297]
+car            score 0.44   box [1093, 392, 1164, 664]
+car            score 0.38   box [750, 362, 944, 500]
+truck          score 0.32   box [283, 369, 459, 491]
+traffic light  score 0.31   box [531, 310, 541, 333]
+car            score 0.26   box [932, 392, 973, 421]
 ```
 
 ### `nms_free.py above.jpg`
 Cars from straight above. The boxes are right, the names are wrong.
 ```
 answer: [2, 6] = objects x (four sides, score, name)
-cell phone     score 0.71   box 94, 49, 256, 351
-bus            score 0.57   box 315, 151, 489, 428
+cell phone     score 0.71   box [94, 49, 256, 351]
+bus            score 0.57   box [315, 151, 489, 428]
 ```
 
 ### `nms_free.py aerial.jpg`
