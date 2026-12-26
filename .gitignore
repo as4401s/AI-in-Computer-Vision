@@ -104,3 +104,8 @@ part-16-object-detection-evolution-and-geometric-losses/data/luggage.jpg
 part-16-object-detection-evolution-and-geometric-losses/data/road.jpg
 part-16-object-detection-evolution-and-geometric-losses/data/zebras.jpg
 part-16-object-detection-evolution-and-geometric-losses/data/instances_val2017.json
+part-17-modern-yolo-architectures-yolov8-to-yolo26/data/street.jpg
+part-17-modern-yolo-architectures-yolov8-to-yolo26/data/luggage.jpg
+part-17-modern-yolo-architectures-yolov8-to-yolo26/data/road.jpg
+part-17-modern-yolo-architectures-yolov8-to-yolo26/data/zebras.jpg
+part-17-modern-yolo-architectures-yolov8-to-yolo26/data/instances_val2017.json

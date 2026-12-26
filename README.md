@@ -23,6 +23,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 14 | AI in Computer Vision 14: DINOv3 in Python, Dense Features, Correspondence and Probing | [part-14-dinov3-in-python-dense-features](part-14-dinov3-in-python-dense-features) |
 | 15 | AI in Computer Vision 15: Datasets, Labels, Metrics and Bias | [part-15-datasets-labels-metrics-and-bias](part-15-datasets-labels-metrics-and-bias) |
 | 16 | AI in Computer Vision 16: Object Detection Evolution and Geometric Losses | [part-16-object-detection-evolution-and-geometric-losses](part-16-object-detection-evolution-and-geometric-losses) |
+| 17 | AI in Computer Vision 17: Modern YOLO Architectures, From YOLOv8 to NMS-Free YOLO26 | [part-17-modern-yolo-architectures-yolov8-to-yolo26](part-17-modern-yolo-architectures-yolov8-to-yolo26) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

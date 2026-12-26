@@ -9,6 +9,7 @@
 # Part 14: numpy, opencv-python, torch, timm (transformers and pillow only for dinov3_transformers.py).
 # Part 15: numpy, opencv-python, torch, torchvision, timm (scikit-learn only for a comparison).
 # Part 16: numpy, torch, torchvision, pillow.
+# Part 17: numpy, opencv-python, torch, torchvision, ultralytics (tested with 8.4.254).
 numpy
 pillow>=11.3
 torch
