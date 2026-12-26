@@ -46,6 +46,11 @@ if __name__ == "__main__":
             keep = greedy_nms(boxes, scores, t)
             keep = keep[scores[keep] > minimum]
             print(f"  threshold {t}: {len(keep):2d} boxes, objects found and boxes too many: {found(boxes[keep], truth)}")
+        perfect = 0
+        for t in range(1, 100):                                             # is there any threshold that solves it?
+            keep = greedy_nms(boxes, scores, t / 100)
+            perfect += found(boxes[keep[scores[keep] > minimum]], truth) == (len(truth), 0)
+        print(f"  thresholds from 0.01 to 0.99 with one box for every object, and none left over: {perfect}")
         keep, value = soft_nms(boxes, scores)
         keep = keep[value > minimum]
         print(f"  Soft-NMS     : {len(keep):2d} boxes, objects found and boxes too many: {found(boxes[keep], truth)}")

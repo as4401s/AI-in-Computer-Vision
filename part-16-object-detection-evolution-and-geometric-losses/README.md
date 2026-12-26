@@ -221,23 +221,25 @@ luggage.jpg: 12 times suitcase in the labels, largest overlap of two of them: Io
   threshold 0.3: 12 boxes, objects found and boxes too many: (10, 2)
   threshold 0.5: 13 boxes, objects found and boxes too many: (10, 3)
   threshold 0.7: 20 boxes, objects found and boxes too many: (10, 10)
+  thresholds from 0.01 to 0.99 with one box for every object, and none left over: 0
   Soft-NMS     : 12 boxes, objects found and boxes too many: (10, 2)
 zebras.jpg: 4 times zebra in the labels, largest overlap of two of them: IoU 0.47
   199 boxes before the clean-up, 95 of them with a score above 0.4
   threshold 0.3:  2 boxes, objects found and boxes too many: (2, 0)
   threshold 0.5:  3 boxes, objects found and boxes too many: (3, 0)
   threshold 0.7:  7 boxes, objects found and boxes too many: (4, 3)
+  thresholds from 0.01 to 0.99 with one box for every object, and none left over: 0
   Soft-NMS     :  4 boxes, objects found and boxes too many: (4, 0)
 
-COCO, 36,334 real objects. A perfect detector with NMS at 0.5 loses 196 of them, 0.5 %.
-In groups of 10 and more: 70 of 9,676, 0.7 %
+COCO, 36,334 real objects. A perfect detector with NMS at 0.5 loses 197 of them, 0.5 %.
+In groups of 10 and more: 69 of 9,676, 0.7 %
   hot dog      5 of 125, 4.0 %
   baseball bat 4 of 145, 2.8 %
-  book         30 of 1,129, 2.7 %
   zebra        7 of 266, 2.6 %
+  book         29 of 1,129, 2.6 %
   motorcycle   8 of 367, 2.2 %
+  knife        7 of 325, 2.2 %
   fork         4 of 215, 1.9 %
-  giraffe      4 of 232, 1.7 %
 ```
 
 ### `latency.py`
