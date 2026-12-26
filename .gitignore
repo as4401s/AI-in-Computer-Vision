@@ -99,3 +99,8 @@ part-15-datasets-labels-metrics-and-bias/data/*.npz
 part-15-datasets-labels-metrics-and-bias/data/*.pt
 part-15-datasets-labels-metrics-and-bias/data/found_people.json
 part-15-datasets-labels-metrics-and-bias/data/model_card.md
+part-16-object-detection-evolution-and-geometric-losses/data/street.jpg
+part-16-object-detection-evolution-and-geometric-losses/data/luggage.jpg
+part-16-object-detection-evolution-and-geometric-losses/data/road.jpg
+part-16-object-detection-evolution-and-geometric-losses/data/zebras.jpg
+part-16-object-detection-evolution-and-geometric-losses/data/instances_val2017.json

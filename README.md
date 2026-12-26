@@ -22,6 +22,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 13 | AI in Computer Vision 13: Self-Supervised Vision, From SimCLR and MAE to DINOv3 | [part-13-self-supervised-vision-mae-to-dinov3](part-13-self-supervised-vision-mae-to-dinov3) |
 | 14 | AI in Computer Vision 14: DINOv3 in Python, Dense Features, Correspondence and Probing | [part-14-dinov3-in-python-dense-features](part-14-dinov3-in-python-dense-features) |
 | 15 | AI in Computer Vision 15: Datasets, Labels, Metrics and Bias | [part-15-datasets-labels-metrics-and-bias](part-15-datasets-labels-metrics-and-bias) |
+| 16 | AI in Computer Vision 16: Object Detection Evolution and Geometric Losses | [part-16-object-detection-evolution-and-geometric-losses](part-16-object-detection-evolution-and-geometric-losses) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
