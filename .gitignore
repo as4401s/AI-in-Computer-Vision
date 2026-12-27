@@ -109,3 +109,7 @@ part-17-modern-yolo-architectures-yolov8-to-yolo26/data/luggage.jpg
 part-17-modern-yolo-architectures-yolov8-to-yolo26/data/road.jpg
 part-17-modern-yolo-architectures-yolov8-to-yolo26/data/zebras.jpg
 part-17-modern-yolo-architectures-yolov8-to-yolo26/data/instances_val2017.json
+part-18-detection-transformers-detr-to-rf-detr/data/street.jpg
+part-18-detection-transformers-detr-to-rf-detr/data/luggage.jpg
+part-18-detection-transformers-detr-to-rf-detr/data/zebras.jpg
+part-18-detection-transformers-detr-to-rf-detr/data/attention_*.jpg

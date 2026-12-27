@@ -10,6 +10,7 @@
 # Part 15: numpy, opencv-python, torch, torchvision, timm (scikit-learn only for a comparison).
 # Part 16: numpy, torch, torchvision, pillow.
 # Part 17: numpy, opencv-python, torch, torchvision, ultralytics (tested with 8.4.254).
+# Part 18: numpy, scipy, opencv-python, torch, torchvision, transformers (tested with 5.27.1), rfdetr (tested with 1.14.1), ultralytics only for COCO128.
 numpy
 pillow>=11.3
 torch
@@ -22,3 +23,5 @@ ultralytics
 scikit-image
 scikit-learn
 timm
+transformers
+rfdetr
