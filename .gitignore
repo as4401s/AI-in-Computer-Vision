@@ -122,3 +122,7 @@ part-19-fine-tuning-rf-detr-and-yolo26-in-production/runs/
 part-19-fine-tuning-rf-detr-and-yolo26-in-production/runs
 part-19-fine-tuning-rf-detr-and-yolo26-in-production/code/*.pt
 part-19-fine-tuning-rf-detr-and-yolo26-in-production/*.pt
+part-20-open-vocabulary-detection-and-auto-labeling/data/table/
+part-20-open-vocabulary-detection-and-auto-labeling/data/table
+part-20-open-vocabulary-detection-and-auto-labeling/data/auto_labels/
+part-20-open-vocabulary-detection-and-auto-labeling/code/*.pt

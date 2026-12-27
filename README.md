@@ -26,6 +26,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 17 | AI in Computer Vision 17: Modern YOLO Architectures, From YOLOv8 to NMS-Free YOLO26 | [part-17-modern-yolo-architectures-yolov8-to-yolo26](part-17-modern-yolo-architectures-yolov8-to-yolo26) |
 | 18 | AI in Computer Vision 18: Detection Transformers, From DETR to RT-DETR and RF-DETR | [part-18-detection-transformers-detr-to-rf-detr](part-18-detection-transformers-detr-to-rf-detr) |
 | 19 | AI in Computer Vision 19: Fine-Tuning RF-DETR and YOLO26 in Production | [part-19-fine-tuning-rf-detr-and-yolo26-in-production](part-19-fine-tuning-rf-detr-and-yolo26-in-production) |
+| 20 | AI in Computer Vision 20: Open-Vocabulary Detection and Zero-Shot Auto-Labeling | [part-20-open-vocabulary-detection-and-auto-labeling](part-20-open-vocabulary-detection-and-auto-labeling) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
