@@ -113,3 +113,12 @@ part-18-detection-transformers-detr-to-rf-detr/data/street.jpg
 part-18-detection-transformers-detr-to-rf-detr/data/luggage.jpg
 part-18-detection-transformers-detr-to-rf-detr/data/zebras.jpg
 part-18-detection-transformers-detr-to-rf-detr/data/attention_*.jpg
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/data/loco/
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/data/loco
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/data/loco-all-v1.json
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/code/runs/
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/code/runs
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/runs/
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/runs
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/code/*.pt
+part-19-fine-tuning-rf-detr-and-yolo26-in-production/*.pt
