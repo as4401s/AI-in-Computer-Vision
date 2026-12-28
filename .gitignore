@@ -164,3 +164,12 @@ part-27-native-3d-point-tracking-and-scene-flow/data/desk
 part-27-native-3d-point-tracking-and-scene-flow/data/desk/
 part-27-native-3d-point-tracking-and-scene-flow/data/results/*.jpg
 part-27-native-3d-point-tracking-and-scene-flow/data/results/desk_for_tapip3d.npz
+part-28-human-pose-keypoints-and-action-recognition/data/clips
+part-28-human-pose-keypoints-and-action-recognition/data/clips/
+part-28-human-pose-keypoints-and-action-recognition/data/coco
+part-28-human-pose-keypoints-and-action-recognition/data/coco/
+part-28-human-pose-keypoints-and-action-recognition/data/models
+part-28-human-pose-keypoints-and-action-recognition/data/results/*.jpg
+part-28-human-pose-keypoints-and-action-recognition/data/results/*.mp4
+part-28-human-pose-keypoints-and-action-recognition/data/results/head.npz
+part-28-human-pose-keypoints-and-action-recognition/data/results/head.pt
