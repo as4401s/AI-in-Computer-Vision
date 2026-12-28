@@ -15,6 +15,7 @@
 # Part 20: numpy, opencv-python, pillow, torch, transformers (tested with 5.27.1), ultralytics (tested with 8.4.254) and its CLIP: pip install git+https://github.com/ultralytics/CLIP.git
 # Part 21: numpy, opencv-python, torch, torchvision, transformers (tested with 5.27.1).
 # Part 22: numpy, opencv-python, nibabel, torch, monai (tested with 1.6.2), transformers (tested with 5.27.1).
+# Part 23: numpy, opencv-python, torch, transformers (tested with 5.27.1), monai only for scan_as_film.py.
 numpy
 pillow>=11.3
 torch

@@ -141,3 +141,13 @@ part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/s1404/
 part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/lidc.zip
 part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/metadata.json
 part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/results/hippocampus.npz
+
+part-23-segment-anything-evolution-sam-1-to-sam-3-1/data/clips
+part-23-segment-anything-evolution-sam-1-to-sam-3-1/data/clips/
+part-23-segment-anything-evolution-sam-1-to-sam-3-1/data/results/*.jpg
+part-23-segment-anything-evolution-sam-1-to-sam-3-1/data/results/*.mp4
+
+part-24-sam-3-in-python-interactive-concept-video-segmentation/data/clips
+part-24-sam-3-in-python-interactive-concept-video-segmentation/data/clips/
+part-24-sam-3-in-python-interactive-concept-video-segmentation/data/results/*.jpg
+part-24-sam-3-in-python-interactive-concept-video-segmentation/data/results/*.mp4
