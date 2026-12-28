@@ -173,3 +173,7 @@ part-28-human-pose-keypoints-and-action-recognition/data/results/*.jpg
 part-28-human-pose-keypoints-and-action-recognition/data/results/*.mp4
 part-28-human-pose-keypoints-and-action-recognition/data/results/head.npz
 part-28-human-pose-keypoints-and-action-recognition/data/results/head.pt
+part-29-classical-3d-vision-epipolar-geometry-and-sfm/data/desk
+part-29-classical-3d-vision-epipolar-geometry-and-sfm/data/desk/
+part-29-classical-3d-vision-epipolar-geometry-and-sfm/data/castle.mp4
+part-29-classical-3d-vision-epipolar-geometry-and-sfm/data/my_photos/
