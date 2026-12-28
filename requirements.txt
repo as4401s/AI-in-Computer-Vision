@@ -22,6 +22,7 @@
 # Part 27: numpy, opencv-python, torch, transformers (Depth Anything V2), and the packages of part 26 for BootsTAPIR. worked_examples.py needs only numpy.
 # Part 28: numpy, opencv-python, torch, torchvision, transformers (ViTPose, RT-DETR, DINOv2), mediapipe (3D pose and hands). worked_examples.py needs only numpy.
 # Part 29: numpy, opencv-python, pycolmap (tested with 4.2.1), torch and kornia (DISK and LightGlue, tested with 0.9.2). worked_examples.py needs only numpy.
+# Part 30: numpy, opencv-python, scipy, pycolmap (bundle adjustment), matplotlib (the plot), torch and torchvision only for maps.py. worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
@@ -43,3 +44,4 @@ dm-tree
 einshape
 mediapipe
 pycolmap
+matplotlib
