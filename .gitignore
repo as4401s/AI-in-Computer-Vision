@@ -163,3 +163,4 @@ part-26-dense-2d-point-tracking-and-optical-flow/data/results/*.mp4
 part-27-native-3d-point-tracking-and-scene-flow/data/desk
 part-27-native-3d-point-tracking-and-scene-flow/data/desk/
 part-27-native-3d-point-tracking-and-scene-flow/data/results/*.jpg
+part-27-native-3d-point-tracking-and-scene-flow/data/results/desk_for_tapip3d.npz

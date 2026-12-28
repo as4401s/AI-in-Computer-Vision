@@ -33,6 +33,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 24 | AI in Computer Vision 24: SAM 3 and SAM 3.1 in Python: Interactive Concept and Video Segmentation | [part-24-sam-3-in-python-interactive-concept-video-segmentation](part-24-sam-3-in-python-interactive-concept-video-segmentation) |
 | 25 | AI in Computer Vision 25: Multi-Object Tracking: ByteTrack, BoT-SORT and Transformer Trackers | [part-25-multi-object-tracking-bytetrack-botsort](part-25-multi-object-tracking-bytetrack-botsort) |
 | 26 | AI in Computer Vision 26: Dense 2D Point Tracking and Optical Flow: RAFT to CoTracker3 | [part-26-dense-2d-point-tracking-and-optical-flow](part-26-dense-2d-point-tracking-and-optical-flow) |
+| 27 | AI in Computer Vision 27: Native 3D Point Tracking and Scene Flow: SpatialTrackerV2 and TAPIP3D | [part-27-native-3d-point-tracking-and-scene-flow](part-27-native-3d-point-tracking-and-scene-flow) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

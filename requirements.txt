@@ -19,6 +19,7 @@
 # Part 24: numpy, opencv-python, torch, transformers (tested with 5.27.1), monai only for scan_clicks.py; ipympl and ipywidgets for the notebook.
 # Part 25: numpy, scipy, opencv-python, torch, transformers (tested with 5.27.1). The first five scripts need only numpy, scipy and opencv-python.
 # Part 26: numpy, opencv-python, torch, torchvision, dm-tree and einshape (for BootsTAPIR). worked_examples.py needs only numpy. imageio[ffmpeg] only for cotracker3_tool.py.
+# Part 27: numpy, opencv-python, torch, transformers (Depth Anything V2), and the packages of part 26 for BootsTAPIR. worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
