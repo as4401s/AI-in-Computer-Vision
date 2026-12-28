@@ -30,6 +30,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 21 | AI in Computer Vision 21: Image Segmentation, U-Net and Mask R-CNN to Mask2Former | [part-21-semantic-instance-panoptic-segmentation](part-21-semantic-instance-panoptic-segmentation) |
 | 22 | AI in Computer Vision 22: Medical Image Segmentation: 3D U-Net, nnU-Net and MONAI | [part-22-medical-image-segmentation-3d-unet-nnunet-monai](part-22-medical-image-segmentation-3d-unet-nnunet-monai) |
 | 23 | AI in Computer Vision 23: Segment Anything Evolution: SAM 1 to SAM 2, SAM 3 and SAM 3.1 | [part-23-segment-anything-evolution-sam-1-to-sam-3-1](part-23-segment-anything-evolution-sam-1-to-sam-3-1) |
+| 24 | AI in Computer Vision 24: SAM 3 and SAM 3.1 in Python: Interactive Concept and Video Segmentation | [part-24-sam-3-in-python-interactive-concept-video-segmentation](part-24-sam-3-in-python-interactive-concept-video-segmentation) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

@@ -151,3 +151,7 @@ part-24-sam-3-in-python-interactive-concept-video-segmentation/data/clips
 part-24-sam-3-in-python-interactive-concept-video-segmentation/data/clips/
 part-24-sam-3-in-python-interactive-concept-video-segmentation/data/results/*.jpg
 part-24-sam-3-in-python-interactive-concept-video-segmentation/data/results/*.mp4
+part-24-sam-3-in-python-interactive-concept-video-segmentation/code/*.mp4
+part-25-multi-object-tracking-bytetrack-botsort/data/clips
+part-25-multi-object-tracking-bytetrack-botsort/data/results/*.jpg
+part-25-multi-object-tracking-bytetrack-botsort/data/results/*.mp4
