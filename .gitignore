@@ -126,3 +126,9 @@ part-20-open-vocabulary-detection-and-auto-labeling/data/table/
 part-20-open-vocabulary-detection-and-auto-labeling/data/table
 part-20-open-vocabulary-detection-and-auto-labeling/data/auto_labels/
 part-20-open-vocabulary-detection-and-auto-labeling/code/*.pt
+
+part-21-semantic-instance-panoptic-segmentation/data/bbbc039
+part-21-semantic-instance-panoptic-segmentation/data/bbbc039/
+part-21-semantic-instance-panoptic-segmentation/data/coco
+part-21-semantic-instance-panoptic-segmentation/data/coco/
+part-21-semantic-instance-panoptic-segmentation/data/*.pt
