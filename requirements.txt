@@ -14,6 +14,7 @@
 # Part 19: numpy, opencv-python, torch, ultralytics (tested with 8.4.254), kornia (tested with 0.9.2), huggingface_hub, rfdetr with its training tools: pip install "rfdetr[train]" (tested with 1.14.1). pycocotools only for a check.
 # Part 20: numpy, opencv-python, pillow, torch, transformers (tested with 5.27.1), ultralytics (tested with 8.4.254) and its CLIP: pip install git+https://github.com/ultralytics/CLIP.git
 # Part 21: numpy, opencv-python, torch, torchvision, transformers (tested with 5.27.1).
+# Part 22: numpy, opencv-python, nibabel, torch, monai (tested with 1.6.2), transformers (tested with 5.27.1).
 numpy
 pillow>=11.3
 torch
@@ -30,3 +31,4 @@ transformers
 rfdetr
 kornia
 huggingface_hub
+monai

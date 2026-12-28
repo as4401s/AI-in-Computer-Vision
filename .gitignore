@@ -132,3 +132,12 @@ part-21-semantic-instance-panoptic-segmentation/data/bbbc039/
 part-21-semantic-instance-panoptic-segmentation/data/coco
 part-21-semantic-instance-panoptic-segmentation/data/coco/
 part-21-semantic-instance-panoptic-segmentation/data/*.pt
+
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/Task04_Hippocampus
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/Task04_Hippocampus/
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/x.tar
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/s1404
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/s1404/
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/lidc.zip
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/metadata.json
+part-22-medical-image-segmentation-3d-unet-nnunet-monai/data/results/hippocampus.npz
