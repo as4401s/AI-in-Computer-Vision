@@ -208,3 +208,7 @@ part-34-train-3d-gaussian-splatting-gsplat-viser/data/office/
 part-34-train-3d-gaussian-splatting-gsplat-viser/data/out
 part-34-train-3d-gaussian-splatting-gsplat-viser/data/out/
 part-34-train-3d-gaussian-splatting-gsplat-viser/code/*.so
+part-35-dynamic-4d-gaussian-splatting/data/robot_chess.mp4
+part-35-dynamic-4d-gaussian-splatting/data/out
+part-35-dynamic-4d-gaussian-splatting/data/out/
+!part-35-dynamic-4d-gaussian-splatting/data/robot_world/*.mp4

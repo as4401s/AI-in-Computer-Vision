@@ -27,6 +27,7 @@
 # Part 32: numpy, opencv-python, torch, pycolmap (compare.py), and the packages of part 31 for Depth Anything 3 (safetensors, einops, omegaconf, addict). worked_examples.py needs only numpy, mini_vggt.py only numpy and torch.
 # Part 33: numpy, opencv-python, torch, pycolmap (cameras.py). worked_examples.py needs only numpy.
 # Part 34: numpy, opencv-python, scipy, torch, pycolmap, viser (tested with 1.1.1), a C++ compiler for the fast rasteriser; gsplat only with a CUDA graphics card; the packages of part 32 for cameras.py with onepass. worked_examples.py needs only numpy.
+# Part 35: numpy, opencv-python, scipy, torch, a C++ compiler for the rasteriser of part 34; one_film.py also transformers (Depth Anything V2) and the packages of part 26 for BootsTAPIR. worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch

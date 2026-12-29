@@ -41,6 +41,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 32 | AI in Computer Vision 32: Feed-Forward 3D Reconstruction in Under a Second: DUSt3R, MASt3R and VGGT | [part-32-feed-forward-3d-dust3r-mast3r-vggt](part-32-feed-forward-3d-dust3r-mast3r-vggt) |
 | 33 | AI in Computer Vision 33: NeRF vs 3D Gaussian Splatting, How Both Work | [part-33-nerf-vs-3d-gaussian-splatting](part-33-nerf-vs-3d-gaussian-splatting) |
 | 34 | AI in Computer Vision 34: Training 3D Gaussian Splatting in Python | [part-34-train-3d-gaussian-splatting-gsplat-viser](part-34-train-3d-gaussian-splatting-gsplat-viser) |
+| 35 | AI in Computer Vision 35: Dynamic 4D Gaussian Splatting, Scenes That Move | [part-35-dynamic-4d-gaussian-splatting](part-35-dynamic-4d-gaussian-splatting) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
