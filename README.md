@@ -39,6 +39,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 30 | AI in Computer Vision 30: Visual Odometry and SLAM: How Robots and Drones Know Where They Are | [part-30-visual-odometry-and-slam](part-30-visual-odometry-and-slam) |
 | 31 | AI in Computer Vision 31: Monocular and Multi-View Depth Estimation: Depth Anything V2 to V3 | [part-31-depth-estimation-depth-anything-v2-to-v3](part-31-depth-estimation-depth-anything-v2-to-v3) |
 | 32 | AI in Computer Vision 32: Feed-Forward 3D Reconstruction in Under a Second: DUSt3R, MASt3R and VGGT | [part-32-feed-forward-3d-dust3r-mast3r-vggt](part-32-feed-forward-3d-dust3r-mast3r-vggt) |
+| 33 | AI in Computer Vision 33: NeRF vs 3D Gaussian Splatting, How Both Work | [part-33-nerf-vs-3d-gaussian-splatting](part-33-nerf-vs-3d-gaussian-splatting) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

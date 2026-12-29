@@ -25,6 +25,7 @@
 # Part 30: numpy, opencv-python, scipy, pycolmap (bundle adjustment), matplotlib (the plot), torch and torchvision only for maps.py. worked_examples.py needs only numpy.
 # Part 31: numpy, opencv-python, torch, transformers, pillow; many_views.py also safetensors, einops, omegaconf, addict and the Depth Anything 3 code (see the README of part 31). worked_examples.py needs only numpy.
 # Part 32: numpy, opencv-python, torch, pycolmap (compare.py), and the packages of part 31 for Depth Anything 3 (safetensors, einops, omegaconf, addict). worked_examples.py needs only numpy, mini_vggt.py only numpy and torch.
+# Part 33: numpy, opencv-python, torch, pycolmap (cameras.py). worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
