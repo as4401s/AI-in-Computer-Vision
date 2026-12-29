@@ -43,6 +43,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 34 | AI in Computer Vision 34: Training 3D Gaussian Splatting in Python | [part-34-train-3d-gaussian-splatting-gsplat-viser](part-34-train-3d-gaussian-splatting-gsplat-viser) |
 | 35 | AI in Computer Vision 35: Dynamic 4D Gaussian Splatting, Scenes That Move | [part-35-dynamic-4d-gaussian-splatting](part-35-dynamic-4d-gaussian-splatting) |
 | 36 | AI in Computer Vision 36: From Gaussian Splats to a Mesh, 2DGS and TSDF | [part-36-mesh-extraction-2dgs-tsdf-inverse-rendering](part-36-mesh-extraction-2dgs-tsdf-inverse-rendering) |
+| 37 | AI in Computer Vision 37: 3D Point Clouds, Voxels and Bird's-Eye-View Perception | [part-37-point-clouds-and-birds-eye-view](part-37-point-clouds-and-birds-eye-view) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
