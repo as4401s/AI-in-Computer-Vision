@@ -212,3 +212,8 @@ part-35-dynamic-4d-gaussian-splatting/data/robot_chess.mp4
 part-35-dynamic-4d-gaussian-splatting/data/out
 part-35-dynamic-4d-gaussian-splatting/data/out/
 !part-35-dynamic-4d-gaussian-splatting/data/robot_world/*.mp4
+part-36-mesh-extraction-2dgs-tsdf-inverse-rendering/data/office
+part-36-mesh-extraction-2dgs-tsdf-inverse-rendering/data/office/
+part-36-mesh-extraction-2dgs-tsdf-inverse-rendering/data/out
+part-36-mesh-extraction-2dgs-tsdf-inverse-rendering/data/out/
+part-36-mesh-extraction-2dgs-tsdf-inverse-rendering/data/ct.nii.gz
