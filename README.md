@@ -37,6 +37,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 28 | AI in Computer Vision 28: Human Pose, Keypoints and Action Recognition | [part-28-human-pose-keypoints-and-action-recognition](part-28-human-pose-keypoints-and-action-recognition) |
 | 29 | AI in Computer Vision 29: Classical 3D Vision: Epipolar Geometry, SuperPoint plus LightGlue and COLMAP | [part-29-classical-3d-vision-epipolar-geometry-and-sfm](part-29-classical-3d-vision-epipolar-geometry-and-sfm) |
 | 30 | AI in Computer Vision 30: Visual Odometry and SLAM: How Robots and Drones Know Where They Are | [part-30-visual-odometry-and-slam](part-30-visual-odometry-and-slam) |
+| 31 | AI in Computer Vision 31: Monocular and Multi-View Depth Estimation: Depth Anything V2 to V3 | [part-31-depth-estimation-depth-anything-v2-to-v3](part-31-depth-estimation-depth-anything-v2-to-v3) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
