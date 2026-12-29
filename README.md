@@ -40,6 +40,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 31 | AI in Computer Vision 31: Monocular and Multi-View Depth Estimation: Depth Anything V2 to V3 | [part-31-depth-estimation-depth-anything-v2-to-v3](part-31-depth-estimation-depth-anything-v2-to-v3) |
 | 32 | AI in Computer Vision 32: Feed-Forward 3D Reconstruction in Under a Second: DUSt3R, MASt3R and VGGT | [part-32-feed-forward-3d-dust3r-mast3r-vggt](part-32-feed-forward-3d-dust3r-mast3r-vggt) |
 | 33 | AI in Computer Vision 33: NeRF vs 3D Gaussian Splatting, How Both Work | [part-33-nerf-vs-3d-gaussian-splatting](part-33-nerf-vs-3d-gaussian-splatting) |
+| 34 | AI in Computer Vision 34: Training 3D Gaussian Splatting in Python | [part-34-train-3d-gaussian-splatting-gsplat-viser](part-34-train-3d-gaussian-splatting-gsplat-viser) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
