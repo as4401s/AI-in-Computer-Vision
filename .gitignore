@@ -239,3 +239,9 @@ part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out
 !part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/vae_full.pt
 !part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/vae_pixels.pt
 !part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/dit.pt
+part-41-controlnet-ip-adapter-and-spatial-control/data/butterflies/
+part-41-controlnet-ip-adapter-and-spatial-control/data/out/*
+!part-41-controlnet-ip-adapter-and-spatial-control/data/out/painter.pt
+!part-41-controlnet-ip-adapter-and-spatial-control/data/out/vae.pt
+!part-41-controlnet-ip-adapter-and-spatial-control/data/out/controlnet.pt
+!part-41-controlnet-ip-adapter-and-spatial-control/data/out/ip_adapter.pt

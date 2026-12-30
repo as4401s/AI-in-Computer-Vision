@@ -47,6 +47,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 38 | AI in Computer Vision 38: 6-DoF Object Pose Estimation and Tracking (FoundationPose) | [part-38-6-dof-object-pose-estimation-foundationpose](part-38-6-dof-object-pose-estimation-foundationpose) |
 | 39 | AI in Computer Vision 39: Diffusion Models from Scratch | [part-39-diffusion-models-from-scratch](part-39-diffusion-models-from-scratch) |
 | 40 | AI in Computer Vision 40: Generative Image Foundations: Latent Diffusion, DiT and Flow Matching | [part-40-generative-image-foundations-latent-diffusion-dit-flow-matching](part-40-generative-image-foundations-latent-diffusion-dit-flow-matching) |
+| 41 | AI in Computer Vision 41: Spatially Controlled Synthesis: ControlNet, IP-Adapter and Depth or Mask Guidance | [part-41-controlnet-ip-adapter-and-spatial-control](part-41-controlnet-ip-adapter-and-spatial-control) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
