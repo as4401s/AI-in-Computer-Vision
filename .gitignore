@@ -245,3 +245,12 @@ part-41-controlnet-ip-adapter-and-spatial-control/data/out/*
 !part-41-controlnet-ip-adapter-and-spatial-control/data/out/vae.pt
 !part-41-controlnet-ip-adapter-and-spatial-control/data/out/controlnet.pt
 !part-41-controlnet-ip-adapter-and-spatial-control/data/out/ip_adapter.pt
+part-42-image-restoration-super-resolution-and-medical-synthesis/data/photos.npy
+part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/*
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/dncnn_clean.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/dncnn_noisy.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/dncnn_ct.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/signs.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/many_answers.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/unrolled_4.pt
+!part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/unrolled_8.pt
