@@ -46,6 +46,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 37 | AI in Computer Vision 37: 3D Point Clouds, Voxels and Bird's-Eye-View Perception | [part-37-point-clouds-voxels-and-birds-eye-view-perception](part-37-point-clouds-voxels-and-birds-eye-view-perception) |
 | 38 | AI in Computer Vision 38: 6-DoF Object Pose Estimation and Tracking (FoundationPose) | [part-38-6-dof-object-pose-estimation-foundationpose](part-38-6-dof-object-pose-estimation-foundationpose) |
 | 39 | AI in Computer Vision 39: Diffusion Models from Scratch | [part-39-diffusion-models-from-scratch](part-39-diffusion-models-from-scratch) |
+| 40 | AI in Computer Vision 40: Generative Image Foundations: Latent Diffusion, DiT and Flow Matching | [part-40-generative-image-foundations-latent-diffusion-dit-flow-matching](part-40-generative-image-foundations-latent-diffusion-dit-flow-matching) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

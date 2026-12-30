@@ -234,3 +234,8 @@ part-39-diffusion-models-from-scratch/data/out/*
 !part-39-diffusion-models-from-scratch/data/out/small.pt
 !part-39-diffusion-models-from-scratch/data/out/blood.pt
 !part-39-diffusion-models-from-scratch/data/out/points.pt
+part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/pictures/
+part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/*
+!part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/vae_full.pt
+!part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/vae_pixels.pt
+!part-40-generative-image-foundations-latent-diffusion-dit-flow-matching/data/out/dit.pt

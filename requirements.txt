@@ -32,6 +32,7 @@
 # Part 37: numpy, pillow, scipy, torch, pandas and transformers (prepare.py, tested with 5.27.1). worked_examples.py, lidar_bev.py need only numpy and pillow.
 # Part 38: numpy, scipy, pillow, opencv-python, torch. worked_examples.py needs only numpy.
 # Part 39: numpy, scipy (quality.py), pillow, torch, matplotlib (points.py). worked_examples.py needs only numpy, watermark.py also pillow.
+# Part 40: numpy, pillow, torch, torchvision (the perceptual loss in train_vae.py); text.py also transformers, only for new sentences. worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
