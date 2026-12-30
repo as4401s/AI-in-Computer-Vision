@@ -229,3 +229,8 @@ part-38-6-dof-object-pose-estimation-foundationpose/data/film48/
 part-38-6-dof-object-pose-estimation-foundationpose/data/out/*
 !part-38-6-dof-object-pose-estimation-foundationpose/data/out/refiner.pt
 !part-38-6-dof-object-pose-estimation-foundationpose/data/out/judge.pt
+part-39-diffusion-models-from-scratch/data/sets/
+part-39-diffusion-models-from-scratch/data/out/*
+!part-39-diffusion-models-from-scratch/data/out/small.pt
+!part-39-diffusion-models-from-scratch/data/out/blood.pt
+!part-39-diffusion-models-from-scratch/data/out/points.pt
