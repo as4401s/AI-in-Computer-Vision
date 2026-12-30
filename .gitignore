@@ -223,3 +223,9 @@ part-37-point-clouds-voxels-and-birds-eye-view-perception/data/points
 part-37-point-clouds-voxels-and-birds-eye-view-perception/data/points/
 part-37-point-clouds-voxels-and-birds-eye-view-perception/data/out
 part-37-point-clouds-voxels-and-birds-eye-view-perception/data/out/
+part-38-6-dof-object-pose-estimation-foundationpose/data/film
+part-38-6-dof-object-pose-estimation-foundationpose/data/film/
+part-38-6-dof-object-pose-estimation-foundationpose/data/film48/
+part-38-6-dof-object-pose-estimation-foundationpose/data/out/*
+!part-38-6-dof-object-pose-estimation-foundationpose/data/out/refiner.pt
+!part-38-6-dof-object-pose-estimation-foundationpose/data/out/judge.pt
