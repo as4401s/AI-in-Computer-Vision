@@ -10,9 +10,9 @@ What it needs:   torch
 import torch
 
 T = 1000                             # the number of steps
-beta = torch.linspace(1e-4, .02, T)  # how much noise in every step (Ho and others, 2020)
+beta = torch.linspace(1e-4, .02, T)  # how much noise in every step
 alpha = 1 - beta
-bar = torch.cumprod(alpha, 0)        # how much of the picture is left after t steps
+bar = torch.cumprod(alpha, 0)        # how much of the picture is left
 
 
 def at(values, t, x):

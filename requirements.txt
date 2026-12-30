@@ -30,6 +30,8 @@
 # Part 35: numpy, opencv-python, scipy, torch, a C++ compiler for the rasteriser of part 34; one_film.py also transformers (Depth Anything V2) and the packages of part 26 for BootsTAPIR. worked_examples.py needs only numpy.
 # Part 36: numpy, opencv-python, torch, open3d (tested with 0.19.0, Python 3.8 to 3.12), and the code of part 34 for train_flat.py; nibabel and scikit-image only for bone.py. worked_examples.py needs only numpy.
 # Part 37: numpy, pillow, scipy, torch, pandas and transformers (prepare.py, tested with 5.27.1). worked_examples.py, lidar_bev.py need only numpy and pillow.
+# Part 38: numpy, scipy, pillow, opencv-python, torch. worked_examples.py needs only numpy.
+# Part 39: numpy, scipy (quality.py), pillow, torch, matplotlib (points.py). worked_examples.py needs only numpy, watermark.py also pillow.
 numpy
 pillow>=11.3
 torch
