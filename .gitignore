@@ -275,3 +275,4 @@ part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/*
 !part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/cells/adapter_model.safetensors
 part-47-embodied-vision-language-action-models/data/out/*
 !part-47-embodied-vision-language-action-models/data/out/small_vla.pt
+!part-48-medical-imaging-ai-in-practice/data/heads.pt
