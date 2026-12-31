@@ -38,6 +38,7 @@
 # Part 43: numpy, pillow, torch; wan_vae.py also diffusers (tested with 0.44) and opencv-python; fill_the_hole.py also transformers (tested with 5.27.1); generate_video.py also diffusers, transformers, safetensors and huggingface_hub. worked_examples.py needs only numpy, tokens.py nothing.
 # Part 44: numpy, pillow, torch; grounded_vqa.py, short_version.py, where_it_looks.py and small_print.py also transformers (tested with 5.27.1). worked_examples.py needs only numpy.
 # Part 45: numpy, pillow, torch; read_label.py, the notebook and watch_it_read.py also transformers (tested with 5.27.1); page_search.py also sentence-transformers (tested with 6.3.0) and pypdfium2. worked_examples.py needs only numpy.
+# Part 46: numpy, pillow, torch, transformers (tested with 5.27.1), peft (tested with 0.22.0), bitsandbytes. worked_examples.py and four_bits.py need only numpy.
 numpy
 pillow>=11.3
 torch

@@ -264,3 +264,12 @@ part-44-vision-language-models-dissected/data/out/*
 part-45-document-intelligence-ocr-and-visual-rag/data/out/*
 !part-45-document-intelligence-ocr-and-visual-rag/data/out/digit_reader.pt
 !part-45-document-intelligence-ocr-and-visual-rag/data/out/end_to_end.pt
+part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/*
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/parcels
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/first_try
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/only_damaged
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/cells
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/parcels/adapter_model.safetensors
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/first_try/adapter_model.safetensors
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/only_damaged/adapter_model.safetensors
+!part-46-fine-tuning-a-spatial-vlm-with-qlora/data/out/cells/adapter_model.safetensors

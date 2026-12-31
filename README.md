@@ -52,6 +52,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 43 | AI in Computer Vision 43: Video Generation and Spatio-Temporal World Models: Cosmos and V-JEPA 2 | [part-43-video-generation-and-world-models](part-43-video-generation-and-world-models) |
 | 44 | AI in Computer Vision 44: Vision-Language Models Dissected: SigLIP 2, Qwen2.5-VL and Molmo | [part-44-vision-language-models-dissected](part-44-vision-language-models-dissected) |
 | 45 | AI in Computer Vision 45: Document AI, OCR 2.0 and ColPali | [part-45-document-intelligence-ocr-and-visual-rag](part-45-document-intelligence-ocr-and-visual-rag) |
+| 46 | Fine-tuning Vision-Language Models: LoRA and QLoRA | [part-46-fine-tuning-a-spatial-vlm-with-qlora](part-46-fine-tuning-a-spatial-vlm-with-qlora) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
