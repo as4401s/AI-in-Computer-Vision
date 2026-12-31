@@ -67,3 +67,5 @@ diffusers
 accelerate
 lpips
 safetensors
+peft
+bitsandbytes
