@@ -53,6 +53,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 44 | AI in Computer Vision 44: Vision-Language Models Dissected: SigLIP 2, Qwen2.5-VL and Molmo | [part-44-vision-language-models-dissected](part-44-vision-language-models-dissected) |
 | 45 | AI in Computer Vision 45: Document AI, OCR 2.0 and ColPali | [part-45-document-intelligence-ocr-and-visual-rag](part-45-document-intelligence-ocr-and-visual-rag) |
 | 46 | AI in Computer Vision 46: Fine-tuning Vision-Language Models: LoRA and QLoRA | [part-46-fine-tuning-a-spatial-vlm-with-qlora](part-46-fine-tuning-a-spatial-vlm-with-qlora) |
+| 47 | AI in Computer Vision 47: Robots that understand us: VLA models, ACT, OpenVLA, pi-zero | [part-47-embodied-vision-language-action-models](part-47-embodied-vision-language-action-models) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
