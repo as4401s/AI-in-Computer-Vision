@@ -257,3 +257,7 @@ part-42-image-restoration-super-resolution-and-medical-synthesis/data/out/*
 part-43-video-generation-and-world-models/data/out/*
 !part-43-video-generation-and-world-models/data/out/table.pt
 !part-43-video-generation-and-world-models/data/out/road.pt
+part-44-vision-language-models-dissected/data/out/*
+!part-44-vision-language-models-dissected/data/out/mini_siglip.pt
+!part-44-vision-language-models-dissected/data/out/mini_siglip.json
+!part-44-vision-language-models-dissected/data/out/mini_vlm.pt
