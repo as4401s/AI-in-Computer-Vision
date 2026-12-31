@@ -261,3 +261,6 @@ part-44-vision-language-models-dissected/data/out/*
 !part-44-vision-language-models-dissected/data/out/mini_siglip.pt
 !part-44-vision-language-models-dissected/data/out/mini_siglip.json
 !part-44-vision-language-models-dissected/data/out/mini_vlm.pt
+part-45-document-intelligence-ocr-and-visual-rag/data/out/*
+!part-45-document-intelligence-ocr-and-visual-rag/data/out/digit_reader.pt
+!part-45-document-intelligence-ocr-and-visual-rag/data/out/end_to_end.pt

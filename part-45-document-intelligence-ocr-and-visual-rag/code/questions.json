@@ -1,0 +1,36 @@
+{
+ "words from the page": [
+  ["frequency multiplier table", [31, 47]],
+  ["vertical multiplier table", [26, 46]],
+  ["distance multiplier table", [27, 47]],
+  ["asymmetric multiplier table", [29, 47]],
+  ["decision tree for coupling quality", [34]],
+  ["hand to container coupling classification: good, fair, poor", [33]],
+  ["the equation for the recommended weight limit", [17, 23]],
+  ["single task job analysis worksheet, empty form", [40]],
+  ["multi-task job analysis worksheet, empty form", [41]],
+  ["redesign suggestions if a multiplier is less than one", [48]],
+  ["what is the lifting index", [17, 35]],
+  ["definition of short, moderate and long lifting duration", [29, 30]],
+  ["suggested citation of this manual", [4]],
+  ["international cooperating organizations", [94]],
+  ["graphic representation of the asymmetry angle", [20]]
+ ],
+ "only visible in the picture": [
+  ["a man with white hair in front of a tall machine", [57]],
+  ["a man in a red shirt next to a wall of boxes", [71]],
+  ["a woman with a ponytail kneels on the floor", [53]],
+  ["a woman with red hair and a green sweater", [84]],
+  ["a man with an apron and clean dishes", [63]],
+  ["a man in a green shirt bends over a big wheel", [49]],
+  ["a man with a bucket in front of a brown shelf", [76]],
+  ["two people at tables, seen from above", [80]],
+  ["a man in a blue shirt puts something into an open box", [67]],
+  ["a man in a green sweater holds a box in front of him, side view", [60]],
+  ["a person from the side with lines at the feet and at the hands", [19]],
+  ["a person with circles on the floor around the feet", [20]],
+  ["a diagram with many green boxes and arrows", [34]],
+  ["the green cover with a big title", [1]],
+  ["the back cover, almost empty and green", [96]]
+ ]
+}
