@@ -49,6 +49,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 40 | AI in Computer Vision 40: Generative Image Foundations: Latent Diffusion, DiT and Flow Matching | [part-40-generative-image-foundations-latent-diffusion-dit-flow-matching](part-40-generative-image-foundations-latent-diffusion-dit-flow-matching) |
 | 41 | AI in Computer Vision 41: Spatially Controlled Synthesis: ControlNet, IP-Adapter and Depth or Mask Guidance | [part-41-controlnet-ip-adapter-and-spatial-control](part-41-controlnet-ip-adapter-and-spatial-control) |
 | 42 | AI in Computer Vision 42: Image Restoration, Super-Resolution and Medical Image Synthesis | [part-42-image-restoration-super-resolution-and-medical-synthesis](part-42-image-restoration-super-resolution-and-medical-synthesis) |
+| 43 | AI in Computer Vision 43: Video Generation and Spatio-Temporal World Models: Cosmos and V-JEPA 2 | [part-43-video-generation-and-world-models](part-43-video-generation-and-world-models) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
