@@ -282,3 +282,14 @@ part-50-self-driving-cars-the-vision-stack/data/out/
 !part-50-self-driving-cars-the-vision-stack/data/end_to_end.pt
 !part-50-self-driving-cars-the-vision-stack/data/lane_perfect.pt
 !part-50-self-driving-cars-the-vision-stack/data/lane_recover.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/practice/net0.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/practice/net1.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/practice/net2.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/clean0.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/clean1.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/clean2.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/wild0.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/wild1.pt
+!part-51-robot-vision-grasping-navigation-manipulation/data/mug/wild2.pt
+part-51-robot-vision-grasping-navigation-manipulation/data/arm/
+part-51-robot-vision-grasping-navigation-manipulation/data/scans/
