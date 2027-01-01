@@ -293,3 +293,6 @@ part-50-self-driving-cars-the-vision-stack/data/out/
 !part-51-robot-vision-grasping-navigation-manipulation/data/mug/wild2.pt
 part-51-robot-vision-grasping-navigation-manipulation/data/arm/
 part-51-robot-vision-grasping-navigation-manipulation/data/scans/
+!part-52-drone-vision-navigation-inspection-mapping/data/cars.pt
+!part-52-drone-vision-navigation-inspection-mapping/data/deer.pt
+!part-52-drone-vision-navigation-inspection-mapping/data/pad.pt

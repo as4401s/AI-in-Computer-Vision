@@ -44,6 +44,7 @@
 # Part 49: numpy, opencv-python, pillow, zxing-cpp (tested with 3.2.3), pytesseract and the program Tesseract (tunnel.py), torch, transformers (tested with 5.27.1), mujoco 4.2 (bin_picking.py). worked_examples.py needs only numpy.
 # Part 50: numpy, scipy, torch, transformers, pillow
 # Part 51: nothing new, only numpy, opencv-python, torch, transformers, mujoco, scipy (already listed)
+# Part 52: nothing new, only numpy, opencv-python, torch, mujoco, transformers, pycolmap, pillow (already listed)
 numpy
 pillow>=11.3
 torch
