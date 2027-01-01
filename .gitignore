@@ -278,3 +278,7 @@ part-47-embodied-vision-language-action-models/data/out/*
 !part-48-medical-imaging-ai-in-practice/data/heads.pt
 part-49-warehouse-and-logistics-vision-package-sorting/data/out/
 !part-49-warehouse-and-logistics-vision-package-sorting/data/cupnet.pt
+part-50-self-driving-cars-the-vision-stack/data/out/
+!part-50-self-driving-cars-the-vision-stack/data/end_to_end.pt
+!part-50-self-driving-cars-the-vision-stack/data/lane_perfect.pt
+!part-50-self-driving-cars-the-vision-stack/data/lane_recover.pt

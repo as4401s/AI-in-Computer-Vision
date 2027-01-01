@@ -56,6 +56,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 47 | AI in Computer Vision 47: Robots that understand us: VLA models, ACT, OpenVLA, pi-zero | [part-47-embodied-vision-language-action-models](part-47-embodied-vision-language-action-models) |
 | 48 | AI in Computer Vision 48: Medical AI in the hospital: DICOM, PACS, triage, FDA | [part-48-medical-imaging-ai-in-practice](part-48-medical-imaging-ai-in-practice) |
 | 49 | AI in Computer Vision 49: How a building sorts a million parcels a day | [part-49-warehouse-and-logistics-vision-package-sorting](part-49-warehouse-and-logistics-vision-package-sorting) |
+| 50 | AI in Computer Vision 50: How a self-driving car sees the road | [part-50-self-driving-cars-the-vision-stack](part-50-self-driving-cars-the-vision-stack) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
