@@ -41,6 +41,7 @@
 # Part 46: numpy, pillow, torch, transformers (tested with 5.27.1), peft (tested with 0.22.0), bitsandbytes. worked_examples.py and four_bits.py need only numpy.
 # Part 47: numpy, pillow, torch, torchvision, safetensors, huggingface_hub, transformers (tested with 5.27); for ACT also mujoco 4.2, dm_control 1.0, gymnasium 1.4, gym-aloha. worked_examples.py needs only numpy.
 # Part 48: torch transformers pillow numpy scipy pydicom
+# Part 49: numpy, opencv-python, pillow, zxing-cpp (tested with 3.2.3), pytesseract and the program Tesseract (tunnel.py), torch, transformers (tested with 5.27.1), mujoco 4.2 (bin_picking.py). worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
@@ -71,3 +72,6 @@ lpips
 safetensors
 peft
 bitsandbytes
+zxing-cpp
+mujoco
+pytesseract
