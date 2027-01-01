@@ -296,3 +296,4 @@ part-51-robot-vision-grasping-navigation-manipulation/data/scans/
 !part-52-drone-vision-navigation-inspection-mapping/data/cars.pt
 !part-52-drone-vision-navigation-inspection-mapping/data/deer.pt
 !part-52-drone-vision-navigation-inspection-mapping/data/pad.pt
+!part-53-agentic-computer-vision-and-tool-use/data/parcels.safetensors

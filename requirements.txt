@@ -45,6 +45,7 @@
 # Part 50: numpy, scipy, torch, transformers, pillow
 # Part 51: nothing new, only numpy, opencv-python, torch, transformers, mujoco, scipy (already listed)
 # Part 52: nothing new, only numpy, opencv-python, torch, mujoco, transformers, pycolmap, pillow (already listed)
+# Part 53: langgraph, torch, torchvision, transformers, safetensors, pillow, numpy
 numpy
 pillow>=11.3
 torch

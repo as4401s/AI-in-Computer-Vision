@@ -59,6 +59,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 50 | AI in Computer Vision 50: How a self-driving car sees the road | [part-50-self-driving-cars-the-vision-stack](part-50-self-driving-cars-the-vision-stack) |
 | 51 | AI in Computer Vision 51: How a robot finds and grabs things it has never seen | [part-51-robot-vision-grasping-navigation-manipulation](part-51-robot-vision-grasping-navigation-manipulation) |
 | 52 | AI in Computer Vision 52: How a drone flies, inspects and maps with its camera | [part-52-drone-vision-navigation-inspection-mapping](part-52-drone-vision-navigation-inspection-mapping) |
+| 53 | AI in Computer Vision 53: When a vision model zooms in, calls tools and checks itself | [part-53-agentic-computer-vision-and-tool-use](part-53-agentic-computer-vision-and-tool-use) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.
