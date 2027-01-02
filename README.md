@@ -62,6 +62,7 @@ Every part has its own folder with runnable code, small sample data and a README
 | 53 | AI in Computer Vision 53: When a vision model zooms in, calls tools and checks itself | [part-53-agentic-computer-vision-and-tool-use](part-53-agentic-computer-vision-and-tool-use) |
 | 54 | AI in Computer Vision 54: How a model runs in a few milliseconds on a drone | [part-54-production-vision-mlops-and-edge-acceleration](part-54-production-vision-mlops-and-edge-acceleration) |
 | 55 | Responsible computer vision: faces, fairness, tricks and a look inside | [part-55-responsible-computer-vision](part-55-responsible-computer-vision) |
+| 56 | The capstone: one system that watches, maps and answers questions | [part-56-capstone-real-time-3d-spatial-perception-engine](part-56-capstone-real-time-3d-spatial-perception-engine) |
 
 ## Run the code
 Use a laptop or desktop with Python 3.9 or newer, or a free online notebook such as Google Colab.

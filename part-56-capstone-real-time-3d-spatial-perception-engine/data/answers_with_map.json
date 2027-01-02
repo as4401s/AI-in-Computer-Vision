@@ -1,0 +1,158 @@
+[
+ {
+  "question": "How far is it from the small cardboard box to the big cardboard box, in centimetres, from surface to surface?",
+  "truth": 13.6,
+  "answer": "Yes, the distance from the small cardboard box to the big cardboard box is 12 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the small cardboard box to the toy squirrel, in centimetres, from surface to surface?",
+  "truth": 13.6,
+  "answer": "From the small cardboard box to the toy squirrel it is 14 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the small cardboard box to the red flower pot, in centimetres, from surface to surface?",
+  "truth": 13.2,
+  "answer": "13 cm",
+  "right": true
+ },
+ {
+  "question": "How far is it from the green mug to the toy cactus, in centimetres, from surface to surface?",
+  "truth": 42.4,
+  "answer": "From the green mug to the toy cactus it is 43 cm.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the alarm clock?",
+  "truth": "blue crate",
+  "answer": "The blue crate is closest to the alarm clock.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the toy fire truck?",
+  "truth": "blue crate",
+  "answer": "The blue crate is the closest thing to the toy fire truck.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the green mug?",
+  "truth": "toy squirrel",
+  "answer": "The toy squirrel is closest to the green mug.",
+  "right": true
+ },
+ {
+  "question": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "truth": "yes",
+  "answer": "Yes. At a height of 20 cm, the closest thing is the big cardboard box, 6 cm away. We want at least 5 cm.",
+  "right": true
+ },
+ {
+  "question": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 35 centimetres, and stay at least 5 centimetres away from everything?",
+  "truth": "yes",
+  "answer": "Yes. At a height of 35 cm, the closest thing is the big cardboard box, 6 cm away. We want at least 5 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the toy bear to the red flower pot, in centimetres, from surface to surface?",
+  "truth": 29.8,
+  "answer": "30 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the toy bear to the blue bowl, in centimetres, from surface to surface?",
+  "truth": 9.2,
+  "answer": "From the toy bear to the blue bowl it is 9 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the small cardboard box to the toy helicopter, in centimetres, from surface to surface?",
+  "truth": 19.2,
+  "answer": "17 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the blue bowl to the pencil case, in centimetres, from surface to surface?",
+  "truth": 39.0,
+  "answer": "38 cm.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the blue bowl?",
+  "truth": "toy bear",
+  "answer": "The toy bear is closest to the blue bowl.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the big cardboard box?",
+  "truth": "small cardboard box",
+  "answer": "The small cardboard box is closest to the big cardboard box.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the pencil case?",
+  "truth": "toy helicopter",
+  "answer": "The toy helicopter is closest to the pencil case.",
+  "right": true
+ },
+ {
+  "question": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "truth": "no",
+  "answer": "No, the robot arm cannot carry the small cardboard box over to the blue crate at a height of 20 centimetres and stay at least 5 centimetres away from everything, because the closest thing at that height is the big cardboard box, 2 cm away, which is less",
+  "right": true
+ },
+ {
+  "question": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 35 centimetres, and stay at least 5 centimetres away from everything?",
+  "truth": "no",
+  "answer": "No, the robot arm cannot carry the small cardboard box over to the blue crate at a height of 35 centimetres and stay at least 5 centimetres away from everything, because the closest thing at that height is the big cardboard box, 2 cm away, which is less",
+  "right": true
+ },
+ {
+  "question": "How far is it from the toy squirrel to the hammer, in centimetres, from surface to surface?",
+  "truth": 54.8,
+  "answer": "From the toy squirrel to the hammer it is 54 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the small cardboard box to the big cardboard box, in centimetres, from surface to surface?",
+  "truth": 39.7,
+  "answer": "From the small cardboard box to the big cardboard box it is 39 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the big cardboard box to the green mug, in centimetres, from surface to surface?",
+  "truth": 34.4,
+  "answer": "From the big cardboard box to the green mug it is 35 cm.",
+  "right": true
+ },
+ {
+  "question": "How far is it from the big cardboard box to the hammer, in centimetres, from surface to surface?",
+  "truth": 66.1,
+  "answer": "Yes, the distance from the big cardboard box to the hammer is 65 cm.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the toy dinosaur?",
+  "truth": "hammer",
+  "answer": "The hammer is closest to the toy dinosaur.",
+  "right": true
+ },
+ {
+  "question": "Which thing is closest to the scissors?",
+  "truth": "blue crate",
+  "answer": "I don't know.",
+  "right": false
+ },
+ {
+  "question": "Which thing is closest to the big cardboard box?",
+  "truth": "blue crate",
+  "answer": "The blue crate is the closest thing to the big cardboard box.",
+  "right": true
+ },
+ {
+  "question": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "truth": "no",
+  "answer": "No, the robot arm cannot carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything, because at that height the closest thing is the toy cactus, 1 cm away, which is",
+  "right": true
+ }
+]

@@ -1,0 +1,168 @@
+[
+ {
+  "kind": "far",
+  "q": "How far is it from the small cardboard box to the big cardboard box, in centimetres, from surface to surface?",
+  "a": 13.6,
+  "table": "table1"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the small cardboard box to the toy squirrel, in centimetres, from surface to surface?",
+  "a": 13.6,
+  "table": "table1"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the small cardboard box to the red flower pot, in centimetres, from surface to surface?",
+  "a": 13.2,
+  "table": "table1"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the green mug to the toy cactus, in centimetres, from surface to surface?",
+  "a": 42.4,
+  "table": "table1"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the alarm clock?",
+  "a": "blue crate",
+  "table": "table1"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the toy fire truck?",
+  "a": "blue crate",
+  "table": "table1"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the green mug?",
+  "a": "toy squirrel",
+  "table": "table1"
+ },
+ {
+  "kind": "carry",
+  "q": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "a": "yes",
+  "gap": 6.8,
+  "thing": "squirrel",
+  "table": "table1"
+ },
+ {
+  "kind": "carry",
+  "q": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 35 centimetres, and stay at least 5 centimetres away from everything?",
+  "a": "yes",
+  "gap": 7.9,
+  "thing": "big box",
+  "table": "table1"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the toy bear to the red flower pot, in centimetres, from surface to surface?",
+  "a": 29.8,
+  "table": "table2"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the toy bear to the blue bowl, in centimetres, from surface to surface?",
+  "a": 9.2,
+  "table": "table2"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the small cardboard box to the toy helicopter, in centimetres, from surface to surface?",
+  "a": 19.2,
+  "table": "table2"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the blue bowl to the pencil case, in centimetres, from surface to surface?",
+  "a": 39.0,
+  "table": "table2"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the blue bowl?",
+  "a": "toy bear",
+  "table": "table2"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the big cardboard box?",
+  "a": "small cardboard box",
+  "table": "table2"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the pencil case?",
+  "a": "toy helicopter",
+  "table": "table2"
+ },
+ {
+  "kind": "carry",
+  "q": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "a": "no",
+  "gap": 1.2,
+  "thing": "big box",
+  "table": "table2"
+ },
+ {
+  "kind": "carry",
+  "q": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 35 centimetres, and stay at least 5 centimetres away from everything?",
+  "a": "no",
+  "gap": 1.2,
+  "thing": "big box",
+  "table": "table2"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the toy squirrel to the hammer, in centimetres, from surface to surface?",
+  "a": 54.8,
+  "table": "table3"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the small cardboard box to the big cardboard box, in centimetres, from surface to surface?",
+  "a": 39.7,
+  "table": "table3"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the big cardboard box to the green mug, in centimetres, from surface to surface?",
+  "a": 34.4,
+  "table": "table3"
+ },
+ {
+  "kind": "far",
+  "q": "How far is it from the big cardboard box to the hammer, in centimetres, from surface to surface?",
+  "a": 66.1,
+  "table": "table3"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the toy dinosaur?",
+  "a": "hammer",
+  "table": "table3"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the scissors?",
+  "a": "blue crate",
+  "table": "table3"
+ },
+ {
+  "kind": "near",
+  "q": "Which thing is closest to the big cardboard box?",
+  "a": "blue crate",
+  "table": "table3"
+ },
+ {
+  "kind": "carry",
+  "q": "Can the robot arm carry the small cardboard box over to the blue crate at a height of 20 centimetres, and stay at least 5 centimetres away from everything?",
+  "a": "no",
+  "gap": 1.8,
+  "thing": "cactus",
+  "table": "table3"
+ }
+]

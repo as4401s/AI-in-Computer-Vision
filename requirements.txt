@@ -48,6 +48,7 @@
 # Part 53: langgraph, torch, torchvision, transformers, safetensors, pillow, numpy
 # Part 54: onnx, onnxscript, onnxruntime, torch, torchvision, opencv-python, numpy, pillow, scikit-learn, mujoco and transformers only for late.py
 # Part 55: opencv-python pandas cryptography pillow torch torchvision
+# Part 56: numpy, scipy, opencv-python, pillow, torch, transformers (OWLv2, SAM 2.1, DINOv3, Qwen3-VL), viser for view.py, a C++ compiler for fast_raster.cpp, and Depth Anything 3 for new photos (see data/README.md). worked_examples.py needs only numpy.
 numpy
 pillow>=11.3
 torch
